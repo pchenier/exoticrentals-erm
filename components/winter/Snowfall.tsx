@@ -1,109 +1,67 @@
-"use client";
+'use client';
 
-import { useEffect, useRef } from "react";
+import { useEffect, useState } from 'react';
 
-/**
- * Light, low-cost snowfall drawn on a single <canvas>.
- * - Not rendered at all with prefers-reduced-motion or Save-Data.
- * - Pauses when off-screen or when the tab is hidden.
- * - Particle count scales with width (≈25 on phones, ≤80 on wide screens).
- */
-export default function Snowfall({ className = "" }: { className?: string }) {
-  const canvasRef = useRef<HTMLCanvasElement>(null);
+// Neige par-dessus la photo d'accueil, en trois plans pour la profondeur :
+// au loin (petits, lents, pâles), au milieu, et tout près (gros, flous, rapides, peu nombreux).
+// Chaque flocon tombe sur toute la hauteur et se balance doucement. Généré côté client,
+// désactivé si la personne a demandé moins d'animations.
+type Flake = { left: number; size: number; dur: number; delay: number; sway: number; swayDur: number; op: number; blur: number };
 
+const LAYERS = [
+  { share: 0.55, size: [1.5, 3], dur: [16, 26], op: [0.35, 0.6], blur: 0, sway: [8, 20] },
+  { share: 0.35, size: [3, 5], dur: [10, 16], op: [0.55, 0.85], blur: 0.4, sway: [15, 35] },
+  { share: 0.1, size: [7, 12], dur: [6, 9], op: [0.35, 0.6], blur: 2.5, sway: [25, 50] },
+] as const;
+
+const rand = ([a, b]: readonly [number, number]) => a + Math.random() * (b - a);
+
+export default function Snowfall({ count = 110, className = '' }: { count?: number; className?: string }) {
+  const [flakes, setFlakes] = useState<Flake[]>([]);
   useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
-    if (reduce || saveData) {
-      canvas.style.display = "none";
-      return;
-    }
-    const ctx = canvas.getContext("2d");
-    if (!ctx) return;
-
-    type Flake = { x: number; y: number; r: number; a: number; vy: number; phase: number; sway: number };
-    let flakes: Flake[] = [];
-    let w = 0;
-    let h = 0;
-    let raf = 0;
-    let running = false;
-    let visible = true;
-    let last = 0;
-
-    const spawn = (anywhere: boolean): Flake => ({
-      x: Math.random() * w,
-      y: anywhere ? Math.random() * h : -5,
-      r: 1 + Math.random() * 2,
-      a: 0.35 + Math.random() * 0.5,
-      vy: 18 + Math.random() * 32, // px per second
-      phase: Math.random() * Math.PI * 2,
-      sway: 6 + Math.random() * 14,
-    });
-
-    const resize = () => {
-      const dpr = Math.min(window.devicePixelRatio || 1, 1.5);
-      const rect = canvas.getBoundingClientRect();
-      w = rect.width;
-      h = rect.height;
-      canvas.width = Math.round(w * dpr);
-      canvas.height = Math.round(h * dpr);
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const target = Math.max(20, Math.min(80, Math.round(w / 18)));
-      while (flakes.length < target) flakes.push(spawn(true));
-      flakes.length = target;
-    };
-
-    const frame = (t: number) => {
-      const dt = last ? Math.min((t - last) / 1000, 0.05) : 0;
-      last = t;
-      ctx.clearRect(0, 0, w, h);
-      ctx.fillStyle = "#ffffff";
-      for (const f of flakes) {
-        f.y += f.vy * dt;
-        f.phase += dt * 0.8;
-        const x = f.x + Math.sin(f.phase) * f.sway;
-        if (f.y > h + 5) Object.assign(f, spawn(false));
-        ctx.globalAlpha = f.a;
-        ctx.beginPath();
-        ctx.arc(x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fill();
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const n = window.innerWidth < 640 ? Math.round(count * 0.55) : count;
+    const out: Flake[] = [];
+    for (const l of LAYERS) {
+      for (let i = 0; i < Math.round(n * l.share); i++) {
+        const dur = rand(l.dur);
+        out.push({
+          left: Math.random() * 100,
+          size: rand(l.size),
+          dur,
+          delay: -Math.random() * dur,
+          sway: rand(l.sway) * (Math.random() < 0.5 ? -1 : 1),
+          swayDur: rand([3, 6]),
+          op: rand(l.op),
+          blur: l.blur,
+        });
       }
-      raf = requestAnimationFrame(frame);
-    };
+    }
+    setFlakes(out);
+  }, [count]);
 
-    const start = () => {
-      if (running || !visible || document.hidden) return;
-      running = true;
-      last = 0;
-      raf = requestAnimationFrame(frame);
-    };
-    const stop = () => {
-      running = false;
-      cancelAnimationFrame(raf);
-    };
-
-    resize();
-    const ro = new ResizeObserver(resize);
-    ro.observe(canvas);
-    const io = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting;
-      if (visible) start();
-      else stop();
-    });
-    io.observe(canvas);
-    const onVis = () => (document.hidden ? stop() : start());
-    document.addEventListener("visibilitychange", onVis);
-    start();
-
-    return () => {
-      stop();
-      ro.disconnect();
-      io.disconnect();
-      document.removeEventListener("visibilitychange", onVis);
-    };
-  }, []);
-
-  return <canvas ref={canvasRef} aria-hidden="true" className={`pointer-events-none ${className}`} />;
+  return (
+    <div aria-hidden className={`snow pointer-events-none overflow-hidden ${className}`}>
+      {flakes.map((f, i) => (
+        <span
+          key={i}
+          className="snowfall"
+          style={{ left: `${f.left}%`, animationDuration: `${f.dur}s`, animationDelay: `${f.delay}s` }}
+        >
+          <span
+            className="snowflake"
+            style={{
+              width: f.size,
+              height: f.size,
+              opacity: f.op,
+              filter: f.blur ? `blur(${f.blur}px)` : undefined,
+              animationDuration: `${f.swayDur}s`,
+              animationDelay: `${-Math.random() * f.swayDur}s`,
+              ['--sway' as string]: `${f.sway}px`,
+            }}
+          />
+        </span>
+      ))}
+    </div>
+  );
 }
