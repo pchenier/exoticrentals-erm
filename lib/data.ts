@@ -2,12 +2,15 @@
 // Used for production where Vercel cannot access local SQLite
 
 // Rental status, set from the admin with the status buttons.
-// "unavailable" / "maintenance" keep the car listed on the site but disable
-// booking for it. (The separate `available` flag hides the car entirely.)
-export type VehicleStatus = "available" | "unavailable" | "maintenance";
+// "unavailable" / "maintenance" / "winter" keep the car listed on the site but
+// disable booking for it. "winter" also shows a snowman warning.
+// (The separate `available` flag hides the car entirely.)
+export type VehicleStatus = "available" | "unavailable" | "maintenance" | "winter";
 
 export function vehicleStatus(v: { status?: VehicleStatus }): VehicleStatus {
-  return v.status === "unavailable" || v.status === "maintenance" ? v.status : "available";
+  return v.status === "unavailable" || v.status === "maintenance" || v.status === "winter"
+    ? v.status
+    : "available";
 }
 
 export function isBookable(v: { status?: VehicleStatus }): boolean {
@@ -18,6 +21,15 @@ export const STATUS_LABEL: Record<VehicleStatus, string> = {
   available: "Available",
   unavailable: "Unavailable",
   maintenance: "In maintenance",
+  winter: "Non disponible pendant l'hiver",
+};
+
+/** Short label for buttons, where the full text doesn't fit. */
+export const STATUS_SHORT: Record<VehicleStatus, string> = {
+  available: "Available",
+  unavailable: "Unavailable",
+  maintenance: "In maintenance",
+  winter: "⛄ Pas l'hiver",
 };
 
 export interface Vehicle {

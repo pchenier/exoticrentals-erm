@@ -587,6 +587,7 @@ const STATUS_OPTIONS: { value: VehicleStatus; label: string; active: string }[] 
   { value: "available", label: "Disponible", active: "bg-green-500/20 text-green-300 border-green-500/40" },
   { value: "unavailable", label: "Non dispo", active: "bg-red-500/20 text-red-300 border-red-500/40" },
   { value: "maintenance", label: "Entretien", active: "bg-amber-500/20 text-amber-300 border-amber-500/40" },
+  { value: "winter", label: "⛄ Hiver", active: "bg-sky-500/20 text-sky-200 border-sky-400/40" },
 ];
 
 function StatusButtons({ value, onChange }: { value: VehicleStatus; onChange: (s: VehicleStatus) => void }) {

@@ -15,6 +15,23 @@ export default function BookButton({
 }) {
   const [open, setOpen] = useState(false);
 
+  if (vehicleStatus({ status }) === "winter") {
+    return (
+      <div
+        role="status"
+        className="flex-1 flex items-center gap-3 px-4 py-3 border border-sky-300/40 bg-sky-400/10 text-sky-100"
+      >
+        <span className="text-3xl leading-none" aria-hidden="true">⛄</span>
+        <span>
+          <span className="block font-display tracking-[0.12em] uppercase text-sm">
+            {STATUS_LABEL.winter}
+          </span>
+          <span className="block text-xs text-sky-100/70">Not available during the winter season</span>
+        </span>
+      </div>
+    );
+  }
+
   if (!isBookable({ status })) {
     return (
       <button
