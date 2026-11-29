@@ -9,6 +9,93 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'igloofest-season-luxury-car-rental-for-montreal-s-winter-festival',
+    title: 'Igloofest Season: Luxury Car Rental for Montreal\'s Winter Festival',
+    date: '2026-11-29',
+    description: 'Igloofest Montreal luxury car rental guide: prices from $599/day, winter-ready supercars and SUVs, delivery to Old Port, and booking info for the festival.',
+    content: `Igloofest Montreal luxury car rental costs between $599 and $2,399 per day depending on the car, with winter-ready SUVs like the Cadillac Escalade at $599/day and exotic options like the Lamborghini Urus at $1,399/day, delivered anywhere in Greater Montreal with a 24 hour minimum rental. Every car in our fleet runs on winter tires from December through March, so you can arrive at the Old Port docks in style without gambling on Montreal's January roads. Here is exactly what it costs, which cars make sense for the festival, and how booking works during the busiest winter weekends in the city.
+
+## Why Book an Igloofest Montreal Luxury Car Rental?
+
+Igloofest runs Thursday through Saturday for three weekends every January and February at the Old Port, and it draws tens of thousands of people into a small footprint near the Jacques-Cartier Quay. Parking near the site fills up early, rideshare surge pricing spikes after midnight sets, and the walk from the metro in a parka at minus 20 is nobody's idea of a good time. A rental car solves all three problems at once.
+
+The practical case is simple: you get heated seats, a warm cabin waiting for you at the end of the night, and a driver's seat worth the trip on its own. The fun case is just as valid. Arriving at a winter festival in a Lamborghini Urus or a Mercedes G63 AMG turns the walk from the parking lot into part of the night. Our clients book Igloofest Montreal luxury car rental packages mostly for group weekends, birthdays, and out-of-town visitors who want the full Montreal winter experience.
+
+We deliver the car to your hotel, condo, or the airport, so you never have to cross the city to pick it up. Details on delivery and minimums are on our [how it works](/how-it-works) page.
+
+## How Much Does a Luxury Car Rental Cost During Igloofest?
+
+Expect to pay between $599 and $2,399 per day during festival season, with the sweet spot for most groups landing between $599 and $1,399 per day. Rates do not change for Igloofest itself, but availability does: the festival weekends are among our busiest of the winter, so booking two to three weeks ahead is the realistic window for the most popular cars.
+
+Here is what the range looks like across the fleet:
+
+- Cadillac Escalade: $599/day, 420 hp, seats seven, the group default for festival weekends
+- BMW M4 Competition: $599/day, 503 hp, 0-100 in 3.8s
+- Porsche Macan GTS: $599/day, 440 hp, 0-100 in 4.2s
+- Mercedes-Maybach GLS 600: $999/day, 550 hp, the warm-up lounge before the cold
+- Audi R8 Spyder: $1,299/day, 562 hp, 0-100 in 3.5s
+- Mercedes G63 AMG: $1,299/day, 500 hp, the winter flex
+- Lamborghini Urus: $1,399/day, 641 hp, 0-100 in 3.6s
+- Lamborghini Huracán Tecnica: $1,599/day, 631 hp, 0-100 in 3.2s
+- Mercedes-Maybach S680 by Virgil Abloh: $2,399/day, 621 hp, the top of the fleet
+
+For the full list with current availability, check the [fleet](/fleet) page.
+
+## Which Cars Work Best for Montreal Winter Driving?
+
+All-wheel drive matters in January, and it is the single biggest factor to weigh when choosing a car for Igloofest. The Lamborghini Urus, with 641 hp and permanent AWD, is the most capable exotic in the fleet for snow and slush, and it clears Montreal's winter ruts without the anxiety a lowered supercar brings. The Mercedes G63 AMG at $1,299/day is the other winter weapon: high clearance, 500 hp, and a presence that photographs well against the Old Port ice.
+
+For groups, the Cadillac Escalade at $599/day is the obvious pick. Seven seats, 420 hp, heated everything, and enough cargo space for everyone's boots and layers. The Mercedes-Maybach GLS 600 at $999/day is the same idea one tier up, with rear seats that basically turn the drive into the pre-party.
+
+Low exotics like the [Lamborghini Huracán Tecnica](/fleet/lamborghini-huracan-tecnica) and the McLaren 600LT Spider are absolutely rentable in winter, but they are fair-weather picks for clear, dry, plowed days. If snow is in the forecast during your rental window, we will tell you straight and steer you toward the Urus or the G63 instead. If a Lamborghini is the goal, our [Lamborghini rental Montreal](/lamborghini-rental-montreal) page breaks down which model fits which conditions.
+
+## Where Do You Park Near the Igloofest Site?
+
+The festival sits on the Jacques-Cartier Quay in the Old Port, and the realistic parking play is the underground lot at Quai Jacques-Cartier plus the lots along de la Commune. Expect to pay festival-night rates, and expect the lots closest to the site to be full by early evening on Saturdays. Arriving 45 minutes before doors opens up more options and lets you do a slow drive-by of the site before the crowds.
+
+If you are staying downtown or in [Old Montreal](/locations/old-montreal), the smarter move is to leave the car at the hotel valet and walk or take a short ride to the docks. For clients staying in [Griffintown](/locations/griffintown) or [Saint-Henri](/locations/saint-henri), the drive down to the Old Port takes under ten minutes outside rush hour. Our delivery service covers all of these neighborhoods, so the car is waiting where you are instead of the other way around.
+
+## What Are the Requirements to Rent During Festival Season?
+
+The standard rules apply year-round, including during Igloofest. You need to be 25 or older for the exotic and luxury tiers, hold a valid driver's license, and provide a credit card for the security deposit. Drivers between 21 and 24 can access select vehicles in the entry tier, like the Audi S5 at $299/day, 349 hp, which is the most affordable way into the fleet for a festival weekend.
+
+Deposits vary by car: expect around $1,000 to $2,000 for standard performance cars and higher for the exotics, with exact figures confirmed at booking. Insurance requirements and the full list of documents are covered on our [FAQ](/faq) page. The minimum rental is 24 hours, which lines up perfectly with a single festival night plus a recovery day to actually enjoy the car.
+
+One winter-specific note: we ask that clients keep exotics off the road during active snowfall and freezing rain, both for your safety and the car's. We monitor forecasts and will flag any risky windows before your rental starts, no surprises on pickup day.
+
+## Can You Extend an Igloofest Rental Into a Full Weekend?
+
+Yes, and most clients do. A single Thursday night set is rarely worth the minimum rental on its own, so the common pattern is a Friday pickup, festival Friday and Saturday nights, and a Sunday return with a proper drive on one of the scenic routes south of the city. Multi-day discounts apply on most cars from the second day onward.
+
+A weekend in the Lamborghini Urus Black on Black at $1,200/day, 641 hp and 0-100 in 3.5s, is a strong template: AWD confidence all weekend, space for four, and a car that looks right parked outside both the festival and your dinner reservation. The [Lamborghini Urus Black on Black](/cars/lamborghini-urus-black-on-black) page has the full spec. If you want a sedan for the weekend instead, the BMW M5 Competition at $599/day, 617 hp and 0-100 in 3.4s, is the best power-per-dollar in the fleet, and the [BMW M5 Competition](/cars/bmw-m5-competition) page covers the details.
+
+## FAQ
+
+### How much does an Igloofest Montreal luxury car rental cost?
+
+Rental rates during Igloofest season run from $299/day for the Audi S5 up to $2,399/day for the Mercedes-Maybach S680 by Virgil Abloh. Most festival bookings land between $599 and $1,399 per day. The minimum rental is 24 hours.
+
+### Do the rental cars have winter tires?
+
+Yes, every car in the fleet runs on winter tires from December through March, as required by Quebec law. AWD models like the Lamborghini Urus and Mercedes G63 AMG handle snow and slush with confidence. We still recommend avoiding low exotics during active snowfall.
+
+### Can I get the car delivered to my hotel in Old Montreal?
+
+Yes, we deliver to hotels, condos, and residences anywhere in Greater Montreal, including Old Montreal, Griffintown, downtown, and Laval. Delivery is included in the booking process at no separate charge for most locations. The car arrives fueled and ready before your rental window starts.
+
+### How old do I need to be to rent a luxury car for Igloofest?
+
+The minimum age is 25 for the exotic and luxury tiers, with a valid license and a credit card for the deposit. Drivers aged 21 to 24 can rent select entry-tier vehicles like the Audi S5 at $299/day. Exact eligibility per car is confirmed at booking.
+
+### How far in advance should I book for festival weekends?
+
+Book two to three weeks ahead for the best selection, since Igloofest weekends are among our busiest of the winter. The Urus, Escalade, and G63 AMG go first for festival dates. Last-minute bookings are still possible, but expect a much shorter list of available cars.
+
+## Book Your Igloofest Rental
+
+Reserve your car for festival weekend by calling [438-809-4417](tel:438-809-4417) or messaging us on WhatsApp at [wa.me/14388094417](https://wa.me/14388094417), and we will confirm availability and delivery in minutes.`,
+  },
+  {
     slug: 'thanksgiving-weekend-exotic-car-rental-montreal',
     title: 'Thanksgiving Weekend Exotic Car Rental Montreal',
     date: '2026-11-28',
