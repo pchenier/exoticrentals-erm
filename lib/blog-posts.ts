@@ -9,6 +9,80 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'cruise-port-montreal-luxury-car-pickup-at-the-terminal',
+    title: 'Cruise Port Montreal: Luxury Car Pickup at the Terminal',
+    date: '2026-12-01',
+    description: 'Montreal cruise port luxury car rental: get a supercar or SUV delivered to the terminal from $599/day. Rates, pickup process, and best cars for cruise passengers.',
+    content: `Montreal cruise port luxury car rental starts at $599/day for a Cadillac Escalade or BMW M4 Competition, with delivery straight to the cruise terminal at the Old Port, so you step off the ship and into the driver's seat. Rates run from $599 to $2,399/day depending on the car, with a 24 hour minimum and no need to detour through an agency counter downtown.
+
+## How Does Luxury Car Pickup at the Montreal Cruise Terminal Work?
+
+A team member meets you at the terminal with the car washed, fueled, and ready, which means zero counter lines and zero shuttle buses. The Port of Montreal cruise terminal sits at the Old Port, about 10 minutes from Old Montreal and 20 minutes from downtown, so the handover takes minutes. You sign, you inspect the car together, you drive.
+
+For a Montreal cruise port luxury car rental, delivery to the terminal is coordinated with your disembarkation time. Cruise ships typically clear passengers between 8 and 10 a.m., and an early pickup means you beat the crowd that heads to the taxi queue. If your ship departs instead of arrives, the same service works in reverse: the car waits at the terminal, you drop it as you board.
+
+## How Much Does a Montreal Cruise Port Luxury Car Rental Cost?
+
+Expect $599 to $2,399/day depending on the model, all deliverable to the cruise terminal. The entry point is the [Cadillac Escalade](/fleet/cadillac-escalade) at $599/day with 420 hp, which is the natural fit for cruise passengers with luggage. At the top end, the [Mercedes-Maybach S680 by Virgil Abloh](/fleet/mercedes-maybach-s680-virgil-abloh) runs $2,399/day with 621 hp and a 0-100 km/h time of 4.4 seconds.
+
+Popular middle options include:
+
+- [Lamborghini Urus](/fleet/lamborghini-urus): $1,399/day, 641 hp, 0-100 in 3.6s, and enough trunk space for two large suitcases
+- [Mercedes-Maybach GLS 600](/fleet/mercedes-maybach-gls-600): $999/day, 550 hp, 0-100 in 4.8s, the comfort pick for long drives to Quebec City
+- [Audi R8 Spyder](/fleet/audi-r8-spyder): $1,299/day, 562 hp, 0-100 in 3.5s, for travelers who want the roof down along the Saint Lawrence
+- [Porsche Panamera GTS](/fleet/porsche-panamera-gts): $699/day, 473 hp, 0-100 in 3.2s, the grand tourer compromise between luggage space and speed
+
+The 24 hour minimum applies to every car, and multi-day bookings are where Montreal cruise port luxury car rental gets interesting. Many passengers rent for two or three days to explore the city before flying out, and the daily rate stays the same while the terminal delivery is included.
+
+## Which Cars Fit Luggage From a Cruise Ship?
+
+Supercars have small trunks, so match the car to your bags before you book. A Huracán swallows one carry-on and nothing else, while an SUV or a four-door handles full cruise luggage without a second vehicle.
+
+The [Lamborghini Urus Black on Black](/cars/lamborghini-urus-black-on-black) at $1,200/day with 641 hp is the best compromise in the fleet: supercar pace, 0-100 in 3.5 seconds, and a real rear cargo area. The [Mercedes G63 AMG](/fleet/mercedes-g63-amg) at $1,299/day with 500 hp does the same job with more presence. If you travel light, one duffel bag each, then the [Lamborghini Huracán EVO Spyder](/fleet/lamborghini-huracan-evo-spyder) at $1,499/day with 631 hp and the roof down is the memorable choice, and the hotel can hold the rest of your luggage while you drive.
+
+## What Are the Requirements to Rent at the Cruise Terminal?
+
+You need a valid driver's license, a second piece of ID or a passport, and a credit card in your name for the security deposit. International visitors arriving off a cruise, which is a large share of Montreal cruise port luxury car rental customers, can use a license from their home country with an International Driving Permit where required.
+
+The minimum age is 25 for the high-performance cars, with some models available at 21. Full insurance coverage is included in the quoted rate, and the deposit varies by car, typically a few thousand dollars held on the credit card and released after the rental. The full breakdown of requirements lives on our [FAQ page](/faq), and the [how it works](/how-it-works) page walks through the booking steps end to end.
+
+## Where Should You Drive After Leaving the Cruise Terminal?
+
+The terminal sits at the edge of Old Montreal, so the good roads start immediately. Head east on Notre-Dame toward [Hochelaga](/locations/hochelaga), then loop back through the city toward Mount Royal for the viewpoint. A classic half-day route is Old Port to Saint-Jérôme along the back roads, about 45 minutes each way, and the [Saint-Jérôme](/locations/saint-jerome) area gives you open highway for the 0-100 pulls.
+
+For a full day, the Eastern Townships run is the one: Montreal to [Sherbrooke](/locations/sherbrooke) and back, roughly 3 hours of driving through winding secondary roads. The [McLaren 600LT Spider](/fleet/mclaren-600lt-spider) at $1,999/day with 592 hp and a 0-100 time of 2.8 seconds is the car for that route, though it demands soft luggage. Passengers with more bags and less time can stay in the city, where [Griffintown](/locations/griffintown) and [Old Montreal](/locations/old-montreal) are both under 10 minutes from the terminal.
+
+## Why Book a Car Delivered to the Terminal Instead of Renting Downtown?
+
+Time and logistics. Cruise disembarkation dumps hundreds of passengers into a taxi line at the same moment, and a rental counter downtown means a shuttle or a cab before you even see paperwork. Terminal delivery collapses all of that into a five minute handover on the pier.
+
+It also solves the luggage problem. You load the car at the terminal itself instead of dragging suitcases through a parking garage, and for groups, one [Mercedes-Maybach GLS 600](/fleet/mercedes-maybach-gls-600) or Escalade replaces two taxis. Reviews from cruise passengers who did exactly this are on our [reviews page](/reviews), and the full model list is on the [fleet page](/fleet) if you want to compare every rate in one place.
+
+## FAQ
+
+### How much does Montreal cruise port luxury car rental cost per day?
+
+Rates run from $599/day for a Cadillac Escalade or BMW M4 Competition up to $2,399/day for the Mercedes-Maybach S680. Most cruise passengers land between $699 and $1,399/day depending on luggage and group size. The 24 hour minimum applies to every vehicle, and terminal delivery is included.
+
+### Can the car be waiting at the terminal when my ship arrives?
+
+Yes, delivery is scheduled around your ship's actual arrival and disembarkation time. A team member meets you at the pier with the car ready, and the handover takes about five minutes. The same works in reverse for departing cruises, with the drop-off at the terminal as you board.
+
+### Can I rent with a foreign driver's license after a cruise?
+
+Yes, a valid license from your home country works, with an International Driving Permit required for some countries. You also need a passport or second ID and a credit card in your name for the deposit. The minimum age is 25 for the highest performance models.
+
+### Which car should I pick if I have cruise luggage?
+
+The Lamborghini Urus at $1,399/day or the Urus Black on Black at $1,200/day, both with 641 hp and real cargo space. The Mercedes-Maybach GLS 600 at $999/day is the comfort alternative for longer drives. Supercars like the Huracán only fit a single carry-on, so plan a hotel luggage drop if you want one.
+
+### How far in advance should I book for cruise season?
+
+Book two to three weeks ahead for June through October, which is peak Montreal cruise season. Weekend dates in July and August go first, especially for the Urus and the Huracán models. Last minute requests can work midweek, but the selection narrows fast.
+
+To book a car delivered to the Montreal cruise terminal, call [438-809-4417](tel:438-809-4417) or message us on [WhatsApp](https://wa.me/14388094417) with your ship name and disembarkation date.`,
+  },
+  {
     slug: 'concert-night-at-the-bell-centre-arrive-in-a-luxury-rental',
     title: 'Concert Night at the Bell Centre: Arrive in a Luxury Rental',
     date: '2026-11-30',
