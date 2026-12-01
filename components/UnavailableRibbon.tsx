@@ -6,7 +6,7 @@ import type { VehicleStatus } from "@/lib/data";
 const RIBBON: Record<Exclude<VehicleStatus, "available">, { icon: string; text: string; sub: string }> = {
   unavailable: { icon: "⛔", text: "Non disponible", sub: "Unavailable" },
   maintenance: { icon: "🔧", text: "En entretien", sub: "In maintenance" },
-  winter: { icon: "⛄", text: "Non disponible l'hiver", sub: "Not available in winter" },
+  winter: { icon: "⛄", text: "Non disponible l'hiver", sub: "Unavailable for winter" },
 };
 
 const HAZARD =
