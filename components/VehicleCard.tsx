@@ -5,12 +5,12 @@ import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
 import { isBookable, vehicleStatus, STATUS_LABEL, STATUS_SHORT, type Vehicle } from "@/lib/data";
 import BookingModal from "./BookingModal";
+import UnavailableRibbon from "./UnavailableRibbon";
 
 export default function VehicleCard({ vehicle, index = 0 }: { vehicle: Vehicle; index?: number }) {
   const [bookingOpen, setBookingOpen] = useState(false);
   const prefersReducedMotion = useReducedMotion();
   const bookable = isBookable(vehicle);
-  const winter = vehicleStatus(vehicle) === "winter";
   // Start with animations DISABLED so SSR renders fully visible cards.
   // After mount we check the device: desktop hover → enable scroll-reveal;
   // touch / reduced-motion → keep static (iOS freezes rAF during momentum
@@ -54,21 +54,7 @@ export default function VehicleCard({ vehicle, index = 0 }: { vehicle: Vehicle; 
               <span className="text-[9px] font-bold uppercase tracking-widest text-obsidian">Verified</span>
             </div>
           )}
-          {winter && (
-            <div className="absolute inset-x-0 bottom-0 z-10 bg-obsidian/85 backdrop-blur-sm border-t border-sky-300/30 px-3 py-2 flex items-center gap-2">
-              <span className="text-xl sm:text-2xl leading-none" aria-hidden="true">⛄</span>
-              <span className="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-sky-100">
-                Non disponible pendant l&apos;hiver
-              </span>
-            </div>
-          )}
-          {!bookable && !winter && (
-            <div className="absolute top-3 right-3 bg-obsidian/90 border border-champagne/40 px-2.5 py-1.5 z-10">
-              <span className="text-[9px] font-bold uppercase tracking-widest text-champagne">
-                {STATUS_LABEL[vehicleStatus(vehicle)]}
-              </span>
-            </div>
-          )}
+          <UnavailableRibbon status={vehicleStatus(vehicle)} />
         </Link>
 
         {/* Content */}

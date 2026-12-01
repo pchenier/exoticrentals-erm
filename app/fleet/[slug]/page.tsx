@@ -1,7 +1,7 @@
 // @ts-nocheck
 import fs from "fs";
 import * as pathModule from "path";
-import { reviews } from "@/lib/data";
+import { reviews, vehicleStatus } from "@/lib/data";
 import { getVehicleBySlug, getAllVehicles } from "@/lib/queries";
 import { notFound } from "next/navigation";
 import Navigation from "@/components/Navigation";
@@ -11,6 +11,7 @@ import ReviewCard from "@/components/ReviewCard";
 import VehicleLightboxGallery from "@/components/VehicleLightboxGallery";
 import HearCarButton from "@/components/HearCarButton";
 import BookButton from "@/components/BookButton";
+import UnavailableRibbon from "@/components/UnavailableRibbon";
 import Link from "next/link";
 import { Metadata } from "next";
 
@@ -64,7 +65,7 @@ export default async function VehicleDetailPage({ params }: Props) {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Gallery */}
             <div>
-              <VehicleLightboxGallery images={vehicle.images} make={vehicle.make} model={vehicle.model} />
+              <VehicleLightboxGallery images={vehicle.images} make={vehicle.make} model={vehicle.model} overlay={<UnavailableRibbon status={vehicleStatus(vehicle)} size="lg" />} />
             </div>
 
             {/* Info */}

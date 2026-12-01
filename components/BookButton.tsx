@@ -26,7 +26,7 @@ export default function BookButton({
           <span className="block font-display tracking-[0.12em] uppercase text-sm">
             {STATUS_LABEL.winter}
           </span>
-          <span className="block text-xs text-sky-100/70">Not available during the winter season</span>
+          <span className="block text-xs text-sky-100/70">Unavailable for winter</span>
         </span>
       </div>
     );
