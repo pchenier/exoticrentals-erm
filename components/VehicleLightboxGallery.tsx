@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import type React from "react";
 
 type ImageItem = { url: string; alt: string; isMain: boolean; position?: string };
 
@@ -10,10 +11,13 @@ export default function VehicleLightboxGallery({
   images,
   make,
   model,
+  overlay,
 }: {
   images: ImageItem[];
   make: string;
   model: string;
+  /** Rendered over the main photo (e.g. the "unavailable" ribbon). */
+  overlay?: React.ReactNode;
 }) {
   const [currentIdx, setCurrentIdx] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -37,13 +41,14 @@ export default function VehicleLightboxGallery({
 
   if (validImages.length === 1) {
     return (
-      <div className="aspect-[16/10] overflow-hidden bg-graphite">
+      <div className="aspect-[16/10] overflow-hidden bg-graphite relative">
         <img
           src={validImages[0].url}
           alt={validImages[0].alt || title}
           className="w-full h-full object-cover"
           style={{ objectPosition: validImages[0].position || "center" }}
         />
+        {overlay}
       </div>
     );
   }
@@ -66,6 +71,8 @@ export default function VehicleLightboxGallery({
             style={{ objectPosition: img.position || "center" }}
           />
         ))}
+
+        {overlay}
 
         {/* Dots in corner */}
         <div className="absolute bottom-3 left-3 flex gap-1.5 z-10">
