@@ -92,7 +92,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "3",
@@ -137,7 +138,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "5",
@@ -198,7 +200,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "6",
@@ -262,7 +265,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "8",
@@ -318,7 +322,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "9",
@@ -430,7 +435,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "13",
@@ -894,7 +900,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "26",
@@ -953,7 +960,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     },
     {
       "id": "27",
@@ -1130,7 +1138,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "unavailable"
     }
   ],
   "faqs": [],
