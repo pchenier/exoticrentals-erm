@@ -9,6 +9,105 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ski-trips-to-mont-tremblant-in-a-luxury-suv',
+    title: 'Ski Trips to Mont-Tremblant in a Luxury SUV',
+    date: '2026-12-02',
+    description: 'Planning a ski trip Mont Tremblant luxury SUV rental? Rent the Urus, G63 or Escalade from $599/day in Montreal with delivery, winter tires and room for your gear.',
+    content: `## Why Book a Ski Trip Mont Tremblant Luxury SUV Rental?
+
+A ski trip Mont Tremblant luxury SUV rental costs between $599 and $1,399 per day depending on the model, with the Cadillac Escalade at $599/day, the Mercedes G63 AMG at $1,299/day, and the Lamborghini Urus at $1,399/day, all available for pickup in Montreal or delivery to your home or hotel. The drive to Tremblant is about 130 km each way, and a proper SUV handles the Laurentian highways, the snow, and your ski bags without compromise. You arrive warm, fast, and in something worth parking in the resort village.
+
+I have done this drive dozens of times, in everything from a base crossover to a twin-turbo Urus. The difference is not subtle. Highway 15 north of Saint-Sauveur gets slushy by mid-morning, the last stretch into the resort is winding, and the village lots fill up by 9 AM on weekends. A luxury SUV solves all three problems at once.
+
+## Which Luxury SUVs Work Best for the Drive to Mont-Tremblant?
+
+The best options in our fleet for a Tremblant run are the Lamborghini Urus, the Mercedes G63 AMG, the Cadillac Escalade, and the Porsche Macan GTS. Each one fits the trip differently depending on how many people and how much gear you are carrying.
+
+The [Lamborghini Urus](/fleet/lamborghini-urus) at $1,399/day is the one people remember. 641 hp, 0-100 in 3.6 seconds, and four real seats plus a trunk that swallows two large ski bags. It is absurdly capable in snow mode. If you want the same platform with a darker look, the [Urus Black on Black](/cars/lamborghini-urus-black-on-black) at $1,200/day is nearly identical: 641 hp, 0-100 in 3.5 seconds.
+
+The [Mercedes G63 AMG](/fleet/mercedes-g63-amg) at $1,299/day, 500 hp, is the status play. It is the vehicle people photograph in front of the Fairmont. It is boxy, loud, and honestly not as comfortable on long highway stretches as the Urus, but nothing else in the village looks like it.
+
+The [Cadillac Escalade](/fleet/cadillac-escalade) at $599/day, 420 hp, is the group answer. Six people, six pairs of skis, boots, duffels, and still room to spread out. If you are splitting the cost four ways, it is the cheapest premium seat on this list.
+
+The [Porsche Macan GTS](/fleet/porsche-macan-gts) at $599/day, 440 hp and 0-100 in 4.2 seconds, is the driver's pick for two people. It is the one I would take on a weekday when the roads are dry and I want the drive itself to be the point.
+
+## How Much Does a Luxury SUV Rental for Mont-Tremblant Cost?
+
+Expect to pay between $599 and $1,399 per day for a ski trip Mont Tremblant luxury SUV rental, with a 24 hour minimum and multi-day rates available for weekend or week-long trips. Most Tremblant visitors book Friday to Sunday, which is three days, so budget accordingly.
+
+Here is the honest breakdown by use case:
+
+- Two people, driver-focused: Porsche Macan GTS, $599/day
+- Four to six people, maximum space: Cadillac Escalade, $599/day
+- Statement arrival, best all-rounder: Lamborghini Urus, $1,399/day
+- Statement arrival, boxy icon: Mercedes G63 AMG, $1,299/day
+
+If you want luxury without the supercar price, the [Mercedes-Maybach GLS 600](/fleet/mercedes-maybach-gls-600) at $999/day, 550 hp and 0-100 in 4.8 seconds, is arguably the most comfortable vehicle in the entire fleet for winter highway driving. Heated everything, massaging rear seats, and it eats the 117 North without effort.
+
+## Is the Drive from Montreal to Mont-Tremblant Hard in Winter?
+
+The drive is about 90 minutes to two hours from downtown Montreal, roughly 130 km via Highway 15 North, and it is easy in a proper SUV but genuinely annoying in a small rental car. The highway section is straightforward, but the final approach through Sainte-Agathe and Mont-Tremblant village involves two-lane roads, hills, and frequent packed snow.
+
+Three things matter for this route:
+
+- Ground clearance and all-wheel drive, which every SUV in our fleet has
+- Winter tires, which are legally required in Quebec from December 1 to March 15 and which all our winter rentals are equipped with
+- Cargo space, because ski bags and boot bags eat a trunk fast
+
+Leave Montreal before 7 AM on a Saturday or you will hit both weekend ski traffic on the 15 and a full parking lot at the resort. Sunday morning northbound is quiet, Sunday afternoon southbound is not. Plan the return for after 4 PM and you will crawl behind every other car coming back to the city.
+
+## Should You Rent a Luxury SUV or a Sports Car for a Tremblant Trip?
+
+Take the SUV, full stop. A sports car works for a summer run up the 117 or a dinner in the village, but for a ski trip with gear, snow, and passengers, the SUV wins on every practical count.
+
+That said, if your trip is less about skiing and more about the weekend itself, a couple of options blur the line. The [Mercedes GLC63s AMG](/fleet/mercedes-glc63s-amg) at $649/day, 510 hp and 0-100 in 3.8 seconds, is a raised hot hatch with real cargo room. And if you are staying in the village and want something purely for the evening drive to dinner, the [Porsche Panamera GTS](/fleet/porsche-panamera-gts) at $699/day, 473 hp and 0-100 in 3.2 seconds, is a four-door that behaves like a coupe.
+
+But for the actual ski trip Mont Tremblant luxury SUV rental use case, meaning skis, boots, cold starts at 6 AM, and a highway run in January, the Urus or the Escalade are the two I keep recommending.
+
+## How Does Pickup and Delivery Work for a Tremblant Trip?
+
+You can pick up your SUV at our Montreal location, or we deliver it to your home, office, or hotel anywhere in Greater Montreal, including Laval, the West Island, and downtown. Delivery is also available in several Laurentian and surrounding areas, so if you are coming from further out, check our [locations](/locations/saint-jerome) coverage or just call us and ask.
+
+The practical flow for a weekend ski trip:
+
+- Book by Wednesday for a Friday pickup, weekends fill fast in season
+- We walk you through the vehicle, winter mode, cargo setup, and the ski-friendly features
+- You drive to Tremblant Friday morning or evening, ski Saturday and Sunday, return Monday
+- Return is at the same spot, or we collect the vehicle from you
+
+If you have never rented from us before, the [how it works](/how-it-works) page covers requirements, and the [FAQ](/faq) answers the insurance and deposit questions. Drivers must meet our age and license requirements, and a security deposit applies on all vehicles, with a higher deposit on the Urus and G63.
+
+## What Do People Actually Say About These Rentals?
+
+The pattern in our [reviews](/reviews) is consistent: people book the Escalade or Urus for a Tremblant weekend expecting transportation, and come back having planned the next trip around the car. The Urus in particular gets repeat bookings from the same groups every season, which tells you the price is worth it to them.
+
+One group last February split a three-day Urus rental for a birthday ski weekend. Four people, $1,399/day, roughly $1,050 each for the weekend for a 641 hp Lamborghini with heated seats and a Bang and Olufsen system. They said the drive up was as good as the skiing. That is the honest pitch for a ski trip Mont Tremblant luxury SUV rental: the car turns two hours of highway into part of the trip instead of dead time.
+
+## FAQ
+
+### How much does it cost to rent a luxury SUV for Mont-Tremblant?
+
+Between $599 and $1,399 per day depending on the model, with a 24 hour minimum. The Cadillac Escalade and Porsche Macan GTS sit at $599/day, the Mercedes-Maybach GLS 600 at $999/day, and the Lamborghini Urus at $1,399/day.
+
+### Can I fit ski equipment in a Lamborghini Urus?
+
+Yes, easily. The Urus has a large rear cargo area that takes two large ski bags, boot bags, and duffels, plus four comfortable seats. In snow mode it is one of the most capable winter vehicles we operate.
+
+### Are winter tires included with the rental?
+
+Yes, all our vehicles are equipped with winter tires during the Quebec mandatory season, which runs from December 1 to March 15. This is a legal requirement in the province and it is included in the rental, not an extra charge.
+
+### How far is Mont-Tremblant from Montreal?
+
+About 130 km, roughly 90 minutes to two hours from downtown via Highway 15 North, longer on winter weekends. Leaving before 7 AM on a Saturday saves you both traffic and a parking headache at the resort.
+
+### Can the SUV be delivered to my home or hotel?
+
+Yes, we deliver anywhere in Greater Montreal, including Laval and downtown hotels, and delivery is available in several surrounding areas as well. Book early in ski season because weekend SUVs are our most requested vehicles from December to March.
+
+To book your SUV for a Tremblant trip, call us at [438-809-4417](tel:438-809-4417) or message us on [WhatsApp](https://wa.me/14388094417) and we will confirm availability for your dates.`,
+  },
+  {
     slug: 'cruise-port-montreal-luxury-car-pickup-at-the-terminal',
     title: 'Cruise Port Montreal: Luxury Car Pickup at the Terminal',
     date: '2026-12-01',
