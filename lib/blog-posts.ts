@@ -9,6 +9,87 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'wedding-car-fleet-montreal-multiple-cars-for-the-whole-party',
+    title: 'Wedding Car Fleet Montreal: Multiple Cars for the Whole Party',
+    date: '2026-12-03',
+    description: 'Wedding car fleet rental Montreal: book multiple exotic cars from $599/day for the couple, bridal party and family. Delivery across Greater Montreal, flexible multi-car packages.',
+    content: `A wedding car fleet rental Montreal package typically costs between $599 and $2,399 per car per day, letting you book two to five vehicles at once so the couple, bridal party, and parents all arrive in style. At Exotic Rentals Montreal we run multi-car bookings every weekend from May to October, delivered anywhere in Greater Montreal with a single contract and one point of contact.
+
+## How Does Wedding Car Fleet Rental in Montreal Work?
+
+You book multiple cars from our fleet under one reservation, with staggered delivery times built around your ceremony and reception schedule. A typical setup is one hero car for the couple, one or two SUVs for parents and grandparents, and a couple of sport sedans for the bridal party. We deliver to the hotel, the ceremony venue, or a private residence, and we coordinate pickup windows so nobody is waiting on a curb in a suit at 3 p.m. in July.
+
+The most common request we get is a white or black SUV pairing with a sports car. The [Cadillac Escalade](/fleet/cadillac-escalade) at $599/day, 420 hp, is the default family shuttle, and it pairs well with almost any hero car in the fleet. If you want to see how the full process works, from deposit to delivery, read [how it works](/how-it-works).
+
+## Which Cars Should You Pick for the Wedding Couple?
+
+The couple's car should be the statement piece, and the two best choices in our fleet are the Mercedes-Maybach S680 by Virgil Abloh at $2,399/day and the Lamborghini Huracán EVO Spyder at $1,499/day. The Maybach S680, 621 hp and 0-100 in 4.4 seconds, is the one to pick if you want rear-seat luxury: the couple sits in the back, doors close, and the cabin is quieter than any limo in the city. The Huracán EVO Spyder, 631 hp and 0-100 in 3.1 seconds, is the pick if you want top-down photos leaving the ceremony.
+
+For something in between, the [Audi R8 Spyder](/fleet/audi-r8-spyder) at $1,299/day, 562 hp and 0-100 in 3.5 seconds, gives you the open-top experience with a more understated look than a Lamborghini. Brides in white dresses often prefer it because the cabin is easier to enter and exit than a low-slung Huracán, which matters when you have a dress with a train.
+
+## What Are the Best Cars for the Bridal Party and Family?
+
+For the bridal party and family, you want space, presence, and comfort, in that order. The [Mercedes-Maybach GLS 600](/fleet/mercedes-maybach-gls-600) at $999/day, 550 hp and 0-100 in 4.8 seconds, seats five in genuine luxury and is the single best family car in the fleet for a wedding. The [Lamborghini Urus](/fleet/lamborghini-urus) at $1,399/day, 641 hp and 0-100 in 3.6 seconds, seats five too, and it makes a stronger visual statement in the photo lineup.
+
+For the groomsmen and bridesmaids, sport sedans work better than supercars because everyone fits. The [Porsche Panamera GTS](/fleet/porsche-panamera-gts) at $699/day, 473 hp and 0-100 in 3.2 seconds, seats four adults comfortably and looks sharp parked in a row outside the venue. The [BMW M3 Competition](/fleet/bmw-m3-competition) at $649/day, 503 hp, is the budget-friendly alternative that still turns heads on Saint-Denis or in Old Montreal.
+
+A proven three-car wedding car fleet rental Montreal package looks like this:
+
+- Couple: Mercedes-Maybach S680 by Virgil Abloh, $2,399/day
+- Parents and grandparents: Mercedes-Maybach GLS 600, $999/day
+- Bridal party: Porsche Panamera GTS, $699/day
+
+That is a complete fleet for $4,097/day, delivered, insured, and scheduled as one booking.
+
+## How Much Does a Multi-Car Wedding Package Cost in Montreal?
+
+A two-car package starts around $1,198/day using the Cadillac Escalade and the [BMW M4 Competition](/fleet/bmw-m4-competition-2023) at $599/day, 503 hp and 0-100 in 3.8 seconds. A three-car package runs roughly $1,800 to $4,100/day depending on whether you go SUV-and-sedan or full exotic. A five-car package with a Maybach, two SUVs, and two sedans tops out around $6,000/day, which is what several of our clients spend for Saturday weddings in June.
+
+Most couples book the cars for a single day, but some extend to 24 or 48 hours to cover the rehearsal dinner or a next-day brunch. The 24-hour minimum applies per car, and multi-car bookings of three or more vehicles get priority delivery windows on Saturdays, which is the day 80 percent of Montreal weddings happen. For full pricing details and deposit requirements, check our [FAQ](/faq).
+
+## Can You Get the Cars Delivered to the Ceremony and Reception?
+
+Yes, we deliver every car in the fleet anywhere in Greater Montreal, including Laval, Longueuil, Brossard, and the West Island, and we handle multi-venue logistics routinely. The driver brings the cars to your chosen address, and we can stagger delivery so the bridal party cars arrive an hour before the couple's car, keeping the hero car clean and the schedule tight. Pickup happens after the reception or the next morning, whichever fits your venue contract.
+
+For ceremonies in [Old Montreal](/locations/old-montreal), we know the loading zones on Rue Saint-Paul and Notre-Dame and will tell you exactly where to stage the cars for photos. For venues in [Laval](/locations/laval) or [Longueuil](/locations/longueuil), we build extra time into the delivery window for bridge traffic on Saturday afternoons. If your venue is outside the island, tell us the address when you book and we will confirm delivery costs and timing in writing.
+
+## How Far in Advance Should You Book a Wedding Car Fleet?
+
+Book three to six months ahead for a June through September Saturday, because those dates fill first and multi-car bookings need the inventory locked in. We only have one Maybach S680 and one Huracán Tecnica, so if either of those is your hero car, six months out is the safe window. Off-season weddings from November to April can be booked four to six weeks ahead with much more flexibility on both cars and pricing.
+
+When you inquire, have three things ready: your wedding date, your ceremony and reception venues, and the number of people who need cars. With that, we can propose a fleet mix in one message and hold the cars with a deposit. Browse the full [fleet](/fleet) to see every option, and read real client feedback on our [reviews](/reviews) page, where wedding bookings make up a large share of the comments.
+
+## What Should You Consider Before Booking Multiple Cars?
+
+Three practical points come up on almost every wedding booking. First, dress logistics: a bride in a full gown cannot fold into a Huracán, so if the couple's car is a supercar, plan a five-minute staging window with a helper. Second, parking: Old Montreal and Plateau venues have limited curb space, so we recommend one staging spot and a rotation plan rather than parking five cars at once. Third, weather: convertibles like the Huracán EVO Spyder and the R8 Spyder are fantastic in July, but book a hardtop backup mindset for April and October dates.
+
+Also think about who drives. Our rentals are self-drive with a valid license and our standard age and insurance requirements, and most wedding clients have a designated uncle or groomsman handle the family cars while the couple rides in the back of the Maybach. If you need chauffeur-style logistics, call us and we will walk through what is possible for your specific venues and timeline.
+
+## FAQ
+
+### How many cars can I rent at once for a wedding in Montreal?
+
+You can rent two to five cars from our fleet under a single multi-car booking, which is the typical range for wedding parties. Every car is delivered under one contract with one deposit structure and a single point of contact for the whole day.
+
+### What is the cheapest wedding car fleet package in Montreal?
+
+The cheapest two-car pairing is the Cadillac Escalade at $599/day with the BMW M4 Competition at $599/day, for a total of $1,198/day. That gives you one luxury SUV for family and one 503 hp sport sedan for the couple or the bridal party.
+
+### Can the bride and groom ride in the back of the Maybach?
+
+Yes, the Mercedes-Maybach S680 by Virgil Abloh at $2,399/day is designed for rear-seat passengers, with a cabin quieter than any limousine on the market. It is the most popular couple's car in our fleet for exactly that reason.
+
+### Do you deliver wedding cars outside Montreal Island?
+
+Yes, we deliver to Laval, Longueuil, Brossard, Terrebonne, and other Greater Montreal locations, and we regularly serve venues in the surrounding regions. Delivery windows are confirmed in writing at the time of booking based on your venue addresses.
+
+### How far in advance should I book wedding cars for a summer Saturday?
+
+Book three to six months ahead for a June through September Saturday, since multi-car bookings require locking several vehicles at once. Off-season dates can usually be confirmed four to six weeks out.
+
+To lock in your wedding car fleet, call us at [438-809-4417](tel:4388094417) or message us on [WhatsApp](https://wa.me/14388094417) with your date, venues, and headcount, and we will send you a fleet proposal the same day.`,
+  },
+  {
     slug: 'ski-trips-to-mont-tremblant-in-a-luxury-suv',
     title: 'Ski Trips to Mont-Tremblant in a Luxury SUV',
     date: '2026-12-02',
