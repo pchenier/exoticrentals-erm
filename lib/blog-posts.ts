@@ -9,6 +9,88 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'picture-cars-for-film-productions-in-montreal',
+    title: 'Picture Cars for Film Productions in Montreal',
+    date: '2026-12-04',
+    description: 'Film production car rental Montreal picture car guide: rates, insurance, logistics and delivery for shoots in Montreal. Fleet from $400/day, delivered on set.',
+    content: `Film production car rental Montreal picture car service starts at $400/day for a hero vehicle, with exotic and luxury picture cars ranging from $400 to $2,399/day depending on the model, all delivered to your set anywhere in Greater Montreal with production-friendly scheduling. At Exotic Rentals Montreal, we have supplied picture cars for commercials, music videos, series shoots and brand films for years, and we know what a production actually needs: a car that starts, looks right on camera, and shows up on time.
+
+## Why Use a Film Production Car Rental in Montreal for Your Picture Car?
+
+Because a picture car has to work on camera, not just exist in a parking lot. A rental fleet gives you access to vehicles that are detailed, mechanically sound and available on short notice, without pulling strings with private owners who may cancel the week before your shoot.
+
+We handle the logistics that productions care about: delivery to set, flexible pickup windows that respect call sheets, and vehicles that are washed and camera-ready on arrival. Our team has worked with production crews in Montreal, Laval, Longueuil and on location shoots further out, so we understand set etiquette and holding vehicles between takes. If you want to see what other clients say about working with us, check our [reviews](/reviews).
+
+## Which Picture Cars Work Best for Montreal Productions?
+
+It depends entirely on the scene. A luxury arrival shot, a street racing sequence and a corporate executive drive each call for a different vehicle. Here is how our fleet maps to common production needs.
+
+For hero shots and high-end lifestyle scenes, the [Mercedes-Maybach S680 by Virgil Abloh](/fleet/mercedes-maybach-s680-virgil-abloh) at $2,399/day is the most striking sedan we operate. 621 hp, 0-100 in 4.4 seconds, and a design collaboration that reads as rare on camera. It photographs like a million-dollar car because it is one.
+
+For action, chase and performance scenes, the [Lamborghini Huracán Tecnica](/fleet/lamborghini-huracan-tecnica) at $1,599/day delivers 631 hp and a 0-100 time of 3.2 seconds. The [Huracán EVO Spyder](/fleet/lamborghini-huracan-evo-spyder) at $1,499/day gives you the same 631 hp with the roof down, which is exactly what you want for a summer driving sequence on the Champlain Bridge or through Old Montreal.
+
+If the scene calls for a villain or a high-roller, the [Lamborghini Urus](/fleet/lamborghini-urus) at $1,399/day is a 641 hp SUV that reads aggressive from every angle. For a tamer but still premium SUV presence, the [Mercedes-Maybach GLS 600](/fleet/mercedes-maybach-gls-600) at $999/day with 550 hp plays the private-jet-on-wheels role perfectly.
+
+Mid-tier options that still look expensive on screen:
+
+- [Audi R8 Spyder](/fleet/audi-r8-spyder): $1,299/day, 562 hp, 0-100 in 3.5 seconds, ideal for open-top night scenes
+- [McLaren 600LT Spider](/fleet/mclaren-600lt-spider): $1,999/day, 592 hp, 0-100 in 2.8 seconds, the fastest accelerating car in the fleet
+- [Mercedes G63 AMG](/fleet/mercedes-g63-amg): $1,299/day, 500 hp, the definitive hip-hop and sports-star vehicle
+- [Porsche Panamera GTS](/fleet/porsche-panamera-gts): $699/day, 473 hp, 0-100 in 3.2 seconds, a great executive or antagonist sedan
+
+On tighter budgets, the [BMW M4 Competition](/fleet/bmw-m4-competition-2023) at $599/day with 503 hp and the [Audi RS5](/cars/audi-rs5) at $400/day with 450 hp both read as performance cars on camera without eating your vehicle budget. The [Toyota GR Supra](/cars/toyota-supra) at $400/day, 420 hp, is a strong pick for tuner-culture scenes or younger-skewing content.
+
+## How Much Does a Picture Car Cost Per Shoot Day?
+
+Expect $400 to $2,399 per day depending on the vehicle class. Entry-level performance cars like the Audi RS5 and Toyota GR Supra sit at $400/day, mid-fleet luxury and performance cars run $599 to $1,299/day, and full exotics like the Huracán Tecnica and Maybach S680 occupy the $1,599 to $2,399/day range.
+
+Multi-day productions should talk to us directly, because consecutive shoot days are priced differently from single-day rentals. We regularly work with productions shooting over two or three days where the car is held overnight, and we structure those bookings accordingly. For full details on rates, deposits and requirements, our [FAQ](/faq) covers the standard terms.
+
+## What Are the Requirements to Book a Picture Car for a Production?
+
+The driver needs to be 25 or older with a valid license and full insurance coverage, and we require a security deposit that varies by vehicle. For high-value exotics like the Huracán Tecnica or the Maybach S680, the deposit and insurance verification process is stricter than for a $400/day RS5.
+
+One important note for productions: if the shoot involves stunts, drifting, driving on closed roads or any non-standard use, that must be disclosed at booking. We can accommodate many production scenarios, but we need to know what the car will actually be doing on set so the right vehicle, the right insurance conversation and the right support can be arranged. Our [how it works](/how-it-works) page walks through the booking steps.
+
+## Can You Deliver the Picture Car Directly to Set?
+
+Yes. Delivery to set is the standard way productions book with us, whether the location is a studio in Saint-Laurent, a rooftop in Griffintown, a residential street in Outremont or a shoot out in Blainville or Terrebonne. Delivery pricing depends on distance and timing, and early-morning call times are something we plan for regularly.
+
+For productions shooting downtown, we know the practical realities: loading zones, permit windows, crew parking and the need to hold a vehicle quietly between setups. Tell us the call sheet and we will build the delivery and pickup around it. If your location is outside the core, we also serve shoots in [Laval](/locations/laval), [Longueuil](/locations/longueuil) and [Old Montreal](/locations/old-montreal) regularly.
+
+## Which Cars Should You Avoid Using as Picture Cars?
+
+Private cars borrowed from friends or crew are the biggest trap in low-budget production. They arrive dirty, they break down, and if anything happens on set you are negotiating with an owner who never signed anything production-friendly. A proper film production car rental in Montreal picture car arrangement gives you a vehicle under a real rental agreement with a company that answers the phone.
+
+The other mistake is booking the wrong class of car for the story. A $400/day coupe does not read as wealth on camera no matter how you light it, and a $2,399/day Maybach in a student film scene will look wrong in the other direction. Match the vehicle to the character and the budget, and if you are unsure, call us and describe the scene. We do this constantly and can tell you in two minutes which car in the fleet fits the frame.
+
+You can browse the full [fleet](/fleet) to see every available vehicle, or start from our [luxury car rental Montreal](/luxury-car-rental-montreal) selection if the scene calls for premium over exotic.
+
+## FAQ
+
+### How much does it cost to rent a picture car for a film production in Montreal?
+
+Picture car rates run from $400/day for performance cars like the Audi RS5 up to $2,399/day for the Mercedes-Maybach S680 by Virgil Abloh. Most productions land between $599 and $1,599/day depending on the vehicle class the scene requires.
+
+### Can a picture car be delivered directly to the film set?
+
+Yes, delivery to set is standard for production bookings anywhere in Greater Montreal, including Laval, Longueuil and the South Shore. Delivery cost depends on distance and call time, and we schedule around early-morning crew call sheets.
+
+### What is the minimum age to drive a rented picture car?
+
+Drivers must be 25 or older with a valid license and full insurance coverage. High-value vehicles like the Lamborghini Huracán Tecnica carry stricter deposit and insurance verification requirements.
+
+### Can I rent an exotic car for stunts or driving scenes?
+
+It depends on the stunt, and you must disclose any non-standard use, including drifting, closed-road filming or chase sequences, at the time of booking. Many production scenarios are possible, but the vehicle and insurance terms need to match what the car will actually do on camera.
+
+### Do you offer multi-day rates for productions shooting over several days?
+
+Yes, consecutive shoot days with overnight holds are priced differently from single-day rentals. Contact us with your shoot schedule and we will structure the booking around your production calendar.
+
+Ready to lock in your picture car? Call us at [438-809-4417](tel:4388094417) or message us on [WhatsApp](https://wa.me/14388094417) with your shoot dates and the scene you are filming.`,
+  },
+  {
     slug: 'wedding-car-fleet-montreal-multiple-cars-for-the-whole-party',
     title: 'Wedding Car Fleet Montreal: Multiple Cars for the Whole Party',
     date: '2026-12-03',
