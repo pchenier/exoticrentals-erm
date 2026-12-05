@@ -9,6 +9,80 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'luxury-suv-road-trip-from-montreal-escalade-urus-and-gls-600',
+    title: 'Luxury SUV Road Trip From Montreal: Escalade, Urus and GLS 600',
+    date: '2026-12-05',
+    description: 'Planning a luxury SUV road trip rental Montreal? Compare the Cadillac Escalade, Maybach GLS 600 and Lamborghini Urus, from $599/day, with real routes and specs.',
+    image: '/cars/urus_black1.jpg',
+    content: `## What Does a Luxury SUV Road Trip Rental in Montreal Cost?
+
+A luxury SUV road trip rental in Montreal costs between $599 and $1,399 per day depending on the model, with the Cadillac Escalade at $599/day, the Mercedes-Maybach GLS 600 at $999/day and the Lamborghini Urus at $1,399/day, all bookable with a 24 hour minimum and delivery anywhere in Greater Montreal. That price range covers three very different road trip experiences: full-size American comfort, limousine-grade luxury and supercar performance in an SUV body. Pick the one that matches your route, because a weekend in the Laurentians and a run to Quebec City put very different demands on a vehicle.
+
+## Which Luxury SUV Should You Pick for a Montreal Road Trip?
+
+It comes down to how many people you are carrying and how you want to feel on arrival. If you are moving five people plus luggage, the Escalade is the obvious call. If the trip is about arriving in style at a hotel or a restaurant, the GLS 600 wins. If the drive itself is the point, the Urus is the only answer.
+
+The [Cadillac Escalade](/fleet/cadillac-escalade) at $599/day gives you 420 hp and a 0-100 time of 5.8 seconds, which is honest for a truck this size. Where it earns its money is space: three rows, a massive cargo area and ride comfort that swallows highway miles between Montreal and Tremblant without any fatigue. For a group road trip, nothing in this class beats the value.
+
+The [Mercedes-Maybach GLS 600](/fleet/mercedes-maybach-gls-600) at $999/day is the chauffeur experience you drive yourself. 550 hp, 0-100 in 4.8 seconds, and rear seats that recline like a first class cabin. This is the SUV for a road trip to the Eastern Townships where the destination is a five star inn and you want to step out already relaxed.
+
+The [Lamborghini Urus](/fleet/lamborghini-urus) at $1,399/day brings 641 hp and 0-100 in 3.6 seconds. It handles like a sports car that happens to sit high, which makes it the most fun SUV on twisting roads like the 138 along the river or the climbs up to Mont-Tremblant. There is also the [Urus Black on Black](/cars/lamborghini-urus-black-on-black) at $1,200/day with the same 641 hp if you prefer a stealth look.
+
+## Where Should You Drive a Luxury SUV From Montreal?
+
+The best road trip routes from Montreal are the Laurentians via Highway 15, the Eastern Townships via Highway 10, and Quebec City via Highway 40 or the slower, prettier 138 along the St. Lawrence. Each one is doable in a day with a luxury SUV, and the vehicle genuinely changes the trip.
+
+The Laurentians run is the classic: Montreal to Mont-Tremblant is about 130 km, roughly 90 minutes without traffic. In the Urus, the sweepers on the 15 north past Sainte-Adèle are where the 641 hp actually makes sense. The Townships route, Montreal to Magog or Knowlton, is about 120 km of rolling farmland and lakes, ideal for the GLS 600 where the point is comfort, not pace. Quebec City is 250 km each way, and that is Escalade territory: set the cruise, load the family, arrive fresh.
+
+If you want a stop worth the detour, Montebello on the Ottawa River is under 90 minutes from downtown, and the road through Oka is one of the nicer drives close to the city. A luxury SUV road trip rental in Montreal is really about these half day routes where the drive is as good as the destination.
+
+## How Much Power and Comfort Do You Actually Get for the Price?
+
+Here is the honest spec comparison across the three:
+
+- Cadillac Escalade: $599/day, 420 hp, 0-100 in 5.8 seconds, three rows, best cargo capacity of the three
+- Mercedes-Maybach GLS 600: $999/day, 550 hp, 0-100 in 4.8 seconds, reclining rear seats, the quietest cabin
+- Lamborghini Urus: $1,399/day, 641 hp, 0-100 in 3.6 seconds, the fastest and sharpest to drive
+
+The gap between the Escalade and the Urus is $800/day, and it buys you 221 more horsepower and a completely different driving experience. The GLS 600 sits in the middle at $999/day and is the best compromise if your group includes people who care about the back seat as much as the driver cares about the engine. All three seat at least four adults comfortably, and all three are available for pickup in Montreal or delivery to locations like [Laval](/locations/laval) or [Old Montreal](/locations/old-montreal).
+
+## What Are the Requirements to Rent a Luxury SUV in Montreal?
+
+You need a valid driver's license, a credit card for the security deposit, and you typically need to be at least 25 years old for the highest performance models, with some flexibility on standard SUVs like the Escalade. The deposit varies by vehicle, so confirm the exact amount when you book. Insurance options are available for the rental period, and kilometer limits depend on the package you choose.
+
+For a road trip specifically, tell us the route when you book. If you are heading to Quebec City or beyond, we will set the km allowance accordingly so you are not counting kilometers on the highway. The full details on documents, deposits and pickup logistics are on our [how it works](/how-it-works) page, and anything specific to your trip can be sorted with a quick call.
+
+## Is a Luxury SUV Road Trip Worth It Compared to a Sedan or a Supercar?
+
+For group travel in Quebec, yes, a luxury SUV is the most practical performance option, and the Urus specifically closes most of the gap to a supercar. A Huracán is more dramatic but seats two with no luggage space, which kills a road trip past one overnight bag. An SUV like the Urus gives you 641 hp, room for four and real cargo space, which means you can actually do the Tremblant run with friends and gear.
+
+The Escalade at $599/day is also the smartest cost per passenger in the fleet. Split four ways, you are paying under $150 per person per day for a 420 hp flagship SUV. That math is hard to beat for a bachelor party weekend or a family trip. You can see the full range of options on our [fleet](/fleet) page or check what other clients said about their rentals on [reviews](/reviews).
+
+## FAQ
+
+### How much does it cost to rent a luxury SUV in Montreal for a road trip?
+
+Luxury SUV rentals in Montreal start at $599/day for the Cadillac Escalade. The Mercedes-Maybach GLS 600 is $999/day and the Lamborghini Urus is $1,399/day, all with a 24 hour minimum rental period.
+
+### Which SUV is best for a group road trip from Montreal?
+
+The Cadillac Escalade is the best choice for groups, with three rows of seats and the largest cargo capacity of the three. For four passengers or fewer who want maximum comfort, the Mercedes-Maybach GLS 600 is the stronger pick.
+
+### Can the Lamborghini Urus handle a long road trip?
+
+Yes, the Urus is one of the few super SUVs that is genuinely comfortable over long distances, with adaptive air suspension and 641 hp on demand. It is the best option if you want the drive itself to be the highlight of the trip.
+
+### Can the luxury SUV be delivered to my location in Montreal?
+
+Delivery is available anywhere in Greater Montreal, including Laval, Longueuil and the West Island, for an additional fee. Pickup at our location is also available if you prefer to swing by and take the keys directly.
+
+### How far in advance should I book a luxury SUV for a weekend road trip?
+
+Book at least a week ahead for summer weekends and holiday periods, since the Urus and GLS 600 are the first to go. Off season, a few days notice is usually enough, but calling ahead is always the safest move.
+
+Ready to plan your road trip? Call us at [438-809-4417](tel:438-809-4417) or message us on [WhatsApp](https://wa.me/14388094417) to book the Escalade, GLS 600 or Urus for your dates.`,
+  },
+  {
     slug: 'picture-cars-for-film-productions-in-montreal',
     title: 'Picture Cars for Film Productions in Montreal',
     date: '2026-12-04',
