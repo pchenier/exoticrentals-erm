@@ -17261,36 +17261,63 @@ C'est cette simplicité, combinée à la qualité de notre flotte et à la trans
     title: 'McLaren 600LT, Le Supercar le Plus Pur de la Flotte',
     date: '2026-05-20',
     image: '/cars/mclaren.jpg',
-    description: 'La 600LT est la McLaren la plus track-focused que vous pouvez louer à Montréal. 592 chevaux, poids plume, un son à réveiller tout le quartier.',
-    content: `La McLaren 600LT n'est pas une voiture de plus dans notre flotte. C'est la machine la plus radicale, la plus pure, la plus axée sur la performance de tout ce que nous proposons à Montréal. LT pour Longtail, une désignation que McLaren réserve à ses créations les plus extrêmes inspirées de la compétition. 592 chevaux extraits d'un V8 biturbo de 3,8 litres, un poids réduit de 96 kilogrammes par rapport à la 570S grâce à des panneaux de carrosserie en carbone, des vitres plus fines et l'élimination de tout ce qui n'est pas essentiel. The result is a car that weighs less, stops harder, and corners flatter than anything else in our garage.
+    description: 'La 600LT est la McLaren la plus axée sur la piste que vous pouvez louer à Montréal. 592 chevaux, poids plume, un son à réveiller tout le quartier.',
+    content: `La McLaren 600LT n'est pas une voiture de plus dans notre flotte. C'est la machine la plus radicale, la plus pure, la plus proche de la compétition que nous proposons à Montréal. LT pour Longtail, une désignation que McLaren réserve à ses créations les plus extrêmes, un clin d'œil aux F1 GTR Longtail des années 90. 592 chevaux extraits d'un V8 biturbo de 3,8 litres, un poids réduit de 96 kilogrammes par rapport à la 570S, des sorties d'échappement qui passent par le toit et un aileron fixe qui ne discute pas. Le résultat pèse moins, freine plus fort et prend moins de roulis que tout ce qui se trouve dans notre garage. À partir de 1 199 dollars par jour, minimum de 24 heures, livraison incluse partout dans le Grand Montréal, voici ce que ça fait de conduire la McLaren la plus exclusive de notre flotte.
 
 ## Pourquoi la 600LT Est Différente de Tout Ce Que Vous Avez Conduit
 
-L'aérodynamique de la 600LT est développée spécifiquement pour générer de l'appui. Le becquet arrière fixe, le diffuseur bas, les canalisations de refroidissement optimisées, tout est conçu pour coller la voiture à la route à haute vitesse. Et les sorties d'échappement sur le toit, juste derrière les vitres latérales, font une entrée en matière sonore que personne dans votre quartier ne va oublier. C'est le son d'un supercar de compétition, pas d'un grand tourisme confortable.
+L'aérodynamique de la 600LT est développée spécifiquement pour générer de l'appui. Le becquet arrière fixe, le diffuseur bas, les canalisations de refroidissement optimisées, tout est conçu pour coller la voiture à la route à haute vitesse. Et les sorties d'échappement sur le toit, juste derrière les vitres latérales, font une entrée en matière sonore que personne dans votre quartier ne va oublier. C'est le son d'un supercar de compétition, pas d'un grand tourisme confortable. Dans un tunnel sous le centre ville, ça résonne comme une annonce publique.
 
-McLaren a poussé le concept de légèreté à un niveau que peu de constructeurs osent approcher. Les sièges sont moulés en carbone, pas rembourrés. Les vitres sont en Gorilla Glass, plus fines de 1 millimètre que celles de la 570S. Les freins sont des carbone céramique de série, pas en option. Le système d'échappement est en titane, fabriqué par Siler Oberlausitz, et pèse 70% de moins qu'un système standard. Every gram matters when you are building a track weapon that also has to be street legal.
+McLaren a poussé le concept de légèreté à un niveau que peu de constructeurs osent approcher. Les sièges sont moulés en carbone, pas rembourrés. Les vitres sont plus fines que celles de la 570S. Les freins sont en carbone céramique de série, pas en option. Le système d'échappement est en titane et pèse une fraction de ce que pèse un système standard. Chaque gramme compte quand on construit une arme de piste qui doit rester légale sur route. C'est cette chasse au poids qui rend la voiture si spéciale: moins de masse à freiner, moins de masse à relancer, plus de tout ce qui compte.
+
+## Les Chiffres Qui Comptent
+
+Sous la carrosserie en carbone, le monocoque MonoCell II et le V8 biturbo de 3,8 litres donnent les chiffres suivants:
+
+- 592 chevaux à 7 500 tours par minute
+- 0 à 100 km/h en 2,9 secondes
+- 0 à 200 km/h en 8,2 secondes
+- Vitesse de pointe de 324 km/h
+- Poids à sec d'environ 1 247 kilogrammes
+- Freins carbone céramique de série et châssis monocoque en carbone
+
+Les chiffres ne racontent qu'une partie de l'histoire, mais ils posent le décor. La 600LT accélère plus fort qu'une Huracán EVO et freine plus tard que presque tout ce qui roule à Montréal. Le rapport puissance poids est le meilleur de la flotte, et ça se sent dès la première entrée de virage.
 
 ## Conduire la 600LT à Montréal: L'Expérience
 
-Conduire la 600LT à Montréal, c'est une expérience qui se distingue de tout ce qu'une Lamborghini peut offrir. Là où la Huracán est théâtrale et expressive, la McLaren est précise et communicative. Chaque mouvement de la route remonte à travers la direction. Chaque correction se fait avec une précision qui surprend. Elle n'a pas besoin d'un V10 atmosphérique pour impressionner. Elle impressionne par sa cohérence, sa rigueur, sa façon de ne jamais décevoir. Sur une route secondaire en Laurentides, les chronomètres parlent d'eux-mêmes.
+Conduire la 600LT à Montréal, c'est une expérience qui se distingue de tout ce qu'une Lamborghini peut offrir. Là où la Huracán est théâtrale et expressive, la McLaren est précise et communicative. Chaque mouvement de la route remonte à travers la direction. Chaque correction se fait avec une précision qui surprend. Elle n'a pas besoin d'un V10 atmosphérique pour impressionner. Elle impressionne par sa cohérence, sa rigueur, sa façon de ne jamais décevoir. Sur une route secondaire en Laurentides, les chronomètres parlent d'eux mêmes.
 
-Le 0 à 100 km/h tombe en 2,9 secondes. Le 0 à 200 km/h en 8,2 secondes. La vitesse de pointe est de 324 km/h. Mais les chiffres ne racontent qu'une partie de l'histoire. Ce qui frappe quand vous prenez le volant, c'est la connexion directe entre vos mains et l'asphalte. La direction n'a pas de filtration. La pédale de frein n'a pas de confort. Le châssis ne demande pas votre permission, il exige votre attention. C'est une voiture qui vous parle, et qui exige que vous répondiez.
+Ce qui frappe quand vous prenez le volant, c'est la connexion directe entre vos mains et l'asphalte. La direction n'a pas de filtration. La pédale de frein n'a pas de confort. Le châssis ne demande pas votre permission, il exige votre attention. C'est une voiture qui vous parle, et qui exige que vous répondiez. Les portes dièdres s'ouvrent vers le haut, vous vous installez bas dans le baquet en carbone, et le monde extérieur devient une série d'entrées et de sorties de virage à traiter avec précision.
+
+Un conseil de conduite avant de partir: la 600LT est docile à basse vitesse si vous la laissez tranquille, mais elle réagit instantanément dès que vous demandez. Prenez trente minutes pour l'apprivoiser avant d'exploiter les derniers 20 pour cent de ses capacités. C'est une voiture qui récompense la progression et qui punit l'improvisation.
 
 ## Les Meilleures Routes pour la 600LT Près de Montréal
 
-La 600LT mérite mieux que le Décarie aux heures de pointe. Voici trois routes qui font justice à ses capacités.
+La 600LT mérite mieux que le Décarie aux heures de pointe. Voici trois routes qui font justice à ses capacités, avec le meilleur moment pour chacune.
 
-La Route 117 vers Mont Tremblant offre de longues courbes et des reliefs qui permettent à la suspension active de travailler. Comptez 90 minutes depuis le centre ville, et prévoyez une pause au village pour laisser les passants admirer la voiture. Le becquet arrière et les sorties d'échappement sur le toit attirent les regards partout où vous vous arrêtez.
+La Route 117 vers Mont Tremblant offre de longues courbes et des reliefs qui permettent à la suspension de travailler. Comptez 90 minutes depuis le centre ville, partez avant 8 heures pour éviter la circulation, et prévoyez une pause au village pour laisser les passants admirer la voiture. Le becquet arrière et les sorties d'échappement sur le toit attirent les regards partout où vous vous arrêtez.
 
 Le chemin du Bord du Lac à Sainte Anne de Bellevue longe le lac Saint Louis avec des virages techniques et des vues dégagées. La 600LT y est dans son élément: légère, agile, capable de réagir instantanément à chaque entrée de virage. C'est une route plus courte mais plus technique, parfaite pour exploiter la précision de la direction McLaren.
 
-Pour une expérience plus urbaine, le Vieux Montréal un dimanche matin offre des rues pavées et des façades historiques qui créent un contraste saisissant avec les lignes agressives de la 600LT. Le son du V8 biturbo résonnant entre les bâtiments anciens, c'est un moment que vous n'oublierez pas. Just be mindful of speed limits in the old quarter.
+Pour une expérience plus urbaine, le Vieux Montréal un dimanche matin offre des rues pavées et des façades historiques qui créent un contraste saisissant avec les lignes agressives de la 600LT. Le son du V8 biturbo résonnant entre les bâtiments anciens, c'est un moment que vous n'oublierez pas. Restez simplement dans les limites de vitesse dans le Vieux Port, et gardez les accélérations franches pour les sections dégagées.
 
-## Tarifs et Réservation
+## 600LT ou Huracán: Laquelle Choisir
 
-La McLaren 600LT est disponible à la location à partir de 2 200 dollars par jour. Le dépôt de sécurité est de 15 000 dollars, bloqué sur votre carte de crédit et libéré au retour du véhicule en bon état. L'assurance complète est obligatoire, sans exception. La durée minimale de location est de 24 heures.
+Si vous hésitez entre la 600LT et une Lamborghini, la vraie question n'est pas laquelle est meilleure, mais laquelle correspond à votre journée. La Huracán est un spectacle: un V10 atmosphérique qui crie, un théâtre permanent, des portes qui coupent la circulation. La 600LT est un instrument: précision, freinage, appui aérodynamique. Pour une sortie photo et une soirée sur Crescent, la Huracán gagne. Pour une matinée de routes secondaires où vous voulez ressentir chaque virage, la 600LT n'a pas de rival dans la flotte.
 
-La disponibilité est réduite en été et les créneaux du week end partent en priorité. Les week ends de Grand Prix en juin sont particulièrement demandés, réservez semaines à l'avance. Nous livrons gratuitement sur l'île de Montréal, à Laval, et partout dans le Grand Montréal, 24 heures sur 7.
+Côté budget, la 600LT à 1 199 dollars par jour est aussi le vrai supercar le plus accessible de la flotte, moins cher qu'une Huracán tout en offrant des performances supérieures en ligne droite. Et si vous devez transporter des passagers ou des bagages, aucune des deux n'est le bon choix: regardez plutôt l'Urus, qui garde 641 chevaux avec quatre vraies places.
+
+## Tarifs, Dépôt et Conditions
+
+La McLaren 600LT est disponible à la location à partir de 1 199 dollars par jour, avec un minimum de 24 heures. Le dépôt de sécurité pour les McLaren se situe entre 5 000 et 10 000 dollars, préautorisé sur votre carte de crédit et libéré au retour du véhicule en bon état. Ce n'est pas une charge, c'est une retenue, et elle disparaît après l'inspection de retour. L'assurance complète est obligatoire, sans exception, et nous pouvons vous en fournir une si vous n'avez pas la vôtre.
+
+Les conditions sont simples: 25 ans minimum, permis de conduire valide depuis au moins deux ans, et un kilométrage inclus de 200 kilomètres par jour avec un supplément raisonnable au delà. La livraison est incluse sur l'île de Montréal, à Laval, et partout dans le Grand Montréal, 24 heures sur 24, 7 jours sur 7.
+
+Un mot sur les saisons: la 600LT est une voiture de beau temps. Toutes nos voitures roulent sur pneus d'hiver du 1 décembre au 15 mars, comme l'exige la loi québécoise, mais pour la 600LT nous recommandons de la sortir les journées sèches et dégagées. Pour conduire tout l'hiver, orientez vous vers l'Urus ou le G63, qui affrontent la neige sans stress.
+
+## Comment Réserver
+
+La disponibilité est réduite en été et les créneaux du week end partent en priorité. Les week ends de Grand Prix en juin sont particulièrement demandés, réservez des semaines à l'avance. Contactez nous par texto ou WhatsApp avec vos dates, nous confirmons votre créneau rapidement, vous laissez le dépôt, et nous livrons la voiture à l'endroit de votre choix à Montréal, propre, pleine et prête.
 
 Si vous hésitez encore entre plusieurs voitures, écrivez nous et on vous aide à choisir selon ce que vous voulez vivre. Contactez Exotic Rentals Montreal au 438 809 4417 ou sur WhatsApp au wa.me/14388094417. On répond directement, en français ou en anglais, et on connaît chaque voiture de notre flotte par cœur.`,
   },
