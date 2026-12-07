@@ -2,7 +2,7 @@
 
 import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
-import { vehicles as staticVehicles } from "@/lib/data";
+import { vehicles as staticVehicles, isBookable } from "@/lib/data";
 import type { Vehicle } from "@/lib/data";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -71,6 +71,9 @@ function FleetContent({ initialVehicles }: { initialVehicles: Vehicle[] }) {
   }
 
   filtered.sort((a, b) => {
+    // Unavailable / maintenance / winter cars go to the end of the list.
+    const bookCompare = Number(!isBookable(a)) - Number(!isBookable(b));
+    if (bookCompare !== 0) return bookCompare;
     const makeCompare = a.make.localeCompare(b.make);
     if (makeCompare !== 0) return makeCompare;
     return (a.displayOrder ?? 99) - (b.displayOrder ?? 99);
