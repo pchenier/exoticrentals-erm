@@ -106,3 +106,11 @@ export const faqs = [
 ];
 
 export const reviews: { id: string; rating: number; title?: string; text: string; customerLabel?: string; verified?: boolean; rentalDate?: string; vehicle?: string }[] = [];
+
+/** Stable sort: bookable cars first, unavailable / maintenance / winter at the end. */
+export function bookableFirst<T extends { status?: VehicleStatus }>(list: T[]): T[] {
+  return list
+    .map((v, i) => ({ v, i }))
+    .sort((a, b) => Number(!isBookable(a.v)) - Number(!isBookable(b.v)) || a.i - b.i)
+    .map((x) => x.v);
+}

@@ -7,6 +7,7 @@ import { slugify } from '@/lib/slugify'
 import { getAllVehiclesLive } from '@/lib/vehicle-store'
 import type { Vehicle } from '@/lib/data'
 import VehicleCard from '@/components/VehicleCard'
+import { bookableFirst } from '@/lib/data'
 
 export const metadata: Metadata = {
   title: 'BMW Rental Montreal. M Series | Exotic Rentals Montreal',
@@ -145,7 +146,7 @@ export default async function BMWRentalMontreal() {
 
             {fleet.length > 0 ? (
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-                {fleet.map((car: CarItem) => (
+                {bookableFirst(fleet).map((car: CarItem) => (
                   <VehicleCard key={car.slug} vehicle={car} />
                 ))}
               </div>

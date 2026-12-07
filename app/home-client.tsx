@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, useReducedMotion } from "framer-motion";
-import { faqs, reviews, vehicles as staticVehicles } from "@/lib/data";
+import { faqs, reviews, vehicles as staticVehicles, bookableFirst } from "@/lib/data";
 import type { Vehicle } from "@/lib/data";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -38,7 +38,7 @@ export default function HomeClient({ initialVehicles, winter = false }: { initia
     }
   }, [initialVehicles.length]);
 
-  const featuredVehicles = allVehicles.filter(v => v.featured).sort((a, b) => (a.displayOrder ?? 99) - (b.displayOrder ?? 99));
+  const featuredVehicles = bookableFirst(allVehicles.filter(v => v.featured).sort((a, b) => (a.displayOrder ?? 99) - (b.displayOrder ?? 99)));
   const availableCount = allVehicles.filter(v => v.available).length;
 
   return (
