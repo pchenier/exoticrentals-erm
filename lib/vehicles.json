@@ -495,7 +495,8 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "status": "winter"
     },
     {
       "id": "18",
