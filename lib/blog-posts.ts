@@ -9,6 +9,91 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'exotic-car-rental-chambly-south-shore-delivery-near-the-fort',
+    title: 'Exotic Car Rental Chambly: South Shore Delivery Near the Fort',
+    date: '2026-12-09',
+    description: 'Exotic car rental Chambly: supercars from $400/day delivered to your door near Fort Chambly. Lamborghini, McLaren, Audi R8, BMW M5 and more on the South Shore.',
+    content: `Exotic car rental Chambly runs from $400/day for an Audi RS5 up to $2,399/day for a Mercedes-Maybach S680, with free delivery of the car directly to your address near Fort Chambly and a 24 hour minimum rental. You do not need to drive into Montreal to pick up a supercar. We bring the car to you, anywhere in Chambly, usually within the hour of your booking window.
+
+Chambly is one of the easiest South Shore towns we serve. It sits about 25 minutes from our Montreal base, close to the Richelieu River, and the roads around the fort and along the river are genuinely fun to drive. Whether you live on rue Martel, near the Chambly Canal, or you are visiting for the weekend and staying near the bassin, exotic car rental Chambly works the same way: you book, we deliver, you drive.
+
+## How Does Exotic Car Rental Chambly Delivery Work?
+
+We deliver the car to your door in Chambly at no extra charge, hand over the keys, walk you through the car, and pick it up when your rental ends. The minimum rental is 24 hours, and you need to be 25 or older with a valid driver's licence and a credit card for the security deposit. The whole process takes about 15 minutes at delivery.
+
+If you want the details on requirements, insurance, and deposits, read our [How It Works page](/how-it-works). It covers everything step by step, and our [FAQ](/faq) answers the questions we get most often. Booking is done by phone or WhatsApp, and you can see the full lineup on our [fleet page](/fleet).
+
+## What Cars Can I Rent in Chambly?
+
+Everything in our fleet is available for delivery to Chambly. Here are the cars renters in the area book most:
+
+- Lamborghini Huracán EVO Spyder: $1,499/day, 631 hp, 0-100 km/h in 3.1 seconds. The convertible version, perfect for a run along the Richelieu.
+- Lamborghini Urus: $1,399/day, 641 hp, 0-100 km/h in 3.6 seconds. The 5-seat super SUV, ideal if you have kids or friends coming along.
+- McLaren 600LT Spider: $1,999/day, 592 hp, 0-100 km/h in 2.8 seconds. The most track-focused car we deliver to the South Shore.
+- Audi R8 V10: $899/day, 562 hp, 0-100 km/h in 3.2 seconds. The best value exotic in the fleet.
+- BMW M5 Competition: $599/day, 617 hp, 0-100 km/h in 3.4 seconds. A sedan that humbles supercars.
+- Cadillac Escalade: $599/day, 420 hp. The group and event favourite.
+
+For the complete list with photos and specs, check the [fleet page](/fleet). If you want to browse by brand, our [Lamborghini rental Montreal page](/lamborghini-rental-montreal) and [McLaren rental Montreal page](/mclaren-rental-montreal) show every model available for Chambly delivery.
+
+## How Much Does Exotic Car Rental Chambly Cost?
+
+Exotic car rental Chambly costs between $400/day and $2,399/day depending on the car, with the Audi RS5 at $400/day being the entry point and the Mercedes-Maybach S680 by Virgil Abloh at $2,399/day being the top of the fleet. Most renters in Chambly spend between $599 and $1,499 per day.
+
+Here is the price ladder so you can budget properly:
+
+- $400 to $599/day: Audi RS5, Toyota GR Supra, Audi RS6, BMW M5 Competition, BMW M4 Competition, BMW M3 Competition, Porsche 911 Carrera 4, Mercedes GT53 AMG, Porsche Macan GTS, Cadillac Escalade.
+- $649 to $899/day: BMW M4 Competition x KITH, Porsche Panamera GTS, Mercedes GLC63s AMG, Audi R8 V10.
+- $1,099 to $1,299/day: Audi R8 V10 PLUS, Audi R8 Spyder, Mercedes G63 AMG, McLaren 600LT.
+- $1,399 to $2,399/day: Lamborghini Urus, Huracán EVO, Huracán EVO Spyder, Huracán Tecnica, McLaren 600LT Spider, Mercedes-Maybach S680.
+
+Weekend rates are the same as weekday rates, but weekend availability goes fast, especially for the Lamborghinis. Book at least a few days ahead if you want a Huracán for a Saturday.
+
+## Where Should I Drive an Exotic Car Near Chambly?
+
+Start at Fort Chambly and the canal, then head north along the Richelieu toward Saint-Jean-sur-Richelieu, or take route 112 toward [Saint-Hyacinthe](/locations/saint-hyacinthe) for open stretches with almost no traffic. The riverside roads between Chambly and Richelieu are some of the best driving roads on the South Shore, and a Huracán EVO Spyder with the top down is the right tool for them.
+
+If you want a longer loop, cross the bridge toward [Longueuil](/locations/longueuil) and run the South Shore boulevards, or head west to [Brossard](/locations/brossard) and up to Montreal for a night out. Chambly's position means you get quiet riverside roads and quick highway access to the city, which is exactly why exotic car rental Chambly is popular with South Shore renters who want both.
+
+For a date night or an anniversary, the Maybach GLS 600 at $999/day with 550 hp is the comfortable play: pick up dinner in Old Montreal, and let the rear seats do the work on the way home.
+
+## Do You Deliver to Other South Shore Towns Near Chambly?
+
+Yes. We deliver to the entire South Shore and Greater Montreal, including [Saint-Jean-sur-Richelieu](/locations/saint-jean-sur-richelieu), [Sainte-Julie and the Rive-Sud via Longueuil](/locations/longueuil), [Bouchard-area towns via Brossard](/locations/brossard), [Granby](/locations/granby), and [Saint-Jérôme](/locations/saint-jerome) on the North Shore. Delivery to Chambly itself is free, and delivery further out is arranged at booking.
+
+Our [luxury car rental Montreal page](/luxury-car-rental-montreal) covers the full service area, and our [car rental Montreal page](/car-rental-montreal) lists the everyday performance options. If you are closer to Montreal than Chambly, we also serve neighbourhoods like [Griffintown](/locations/griffintown) and [Old Montreal](/locations/old-montreal) with the same delivery process.
+
+## What Do I Need to Rent a Car in Chambly?
+
+You need to be 25 or older, hold a valid driver's licence, and provide a credit card for the security deposit. The deposit varies by car, from around $2,000 for the RS5 up to $10,000 for the Maybach S680, and it is held, not charged. Insurance is included subject to our terms, and you can read the full conditions on the [How It Works page](/how-it-works).
+
+One rule matters more than the rest: no track use. These are street cars, and the Huracán Tecnica's 631 hp and 3.2 second 0-100 time are for the road. Everything else is common sense, and we go over it with you at delivery in Chambly.
+
+## FAQ
+
+### Is delivery to Chambly really free?
+
+Yes, delivery and pickup anywhere in Chambly are included in the daily rate. We bring the car to your home, hotel, or any address near the fort and the canal, and we collect it at the end of your rental.
+
+### What is the cheapest exotic car delivered to Chambly?
+
+The Audi RS5 at $400/day with 450 hp and a 0-100 time of 3.9 seconds is the entry point. The Toyota GR Supra at $400/day is the other option at that price, with 420 hp.
+
+### Can I rent a Lamborghini in Chambly for one day?
+
+Yes, the minimum rental is 24 hours, and the Lamborghini Huracán EVO is $1,499/day with 610 hp. The Urus at $1,399/day is the option if you need four doors and real seats for passengers.
+
+### Do I need to be a Chambly resident to book?
+
+No. We deliver to residents and visitors alike, including people staying in hotels or short-term rentals in the area. If you are visiting the fort and the canal for a weekend, we can deliver the car to your accommodation.
+
+### Which car is best for a wedding or event in Chambly?
+
+The Cadillac Escalade at $599/day works for the wedding party, and the Mercedes-Maybach S680 at $2,399/day is the statement car for the couple. For arrival photos at a venue near the Richelieu, the Huracán EVO Spyder at $1,499/day is the most requested choice.
+
+To book exotic car rental Chambly, call us at [438-809-4417](tel:4388094417) or message us on [WhatsApp](https://wa.me/14388094417) and we will confirm your car and delivery time on the spot.`,
+  },
+  {
     slug: 'the-best-time-of-year-to-rent-a-supercar-in-montreal',
     title: 'The Best Time of Year to Rent a Supercar in Montreal',
     date: '2026-12-07',
