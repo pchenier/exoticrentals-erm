@@ -9,6 +9,102 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'exotic-car-rental-mascouche-north-shore-luxury-delivery',
+    title: 'Exotic Car Rental Mascouche: North Shore Luxury Delivery',
+    date: '2026-12-11',
+    description: 'Exotic car rental Mascouche: rent Lamborghini, McLaren, Porsche and more from $400/day, delivered to your door on the North Shore. Book today.',
+    content: `Exotic car rental Mascouche starts at $400/day for an Audi RS5 and runs up to $2,399/day for the Mercedes-Maybach S680 by Virgil Abloh, with free delivery to Mascouche and anywhere on the North Shore, 24 hour minimum rental. You do not need to drive into Montreal to pick up a supercar. We bring the car to your driveway, your hotel, or your event, fully fueled and detailed.
+
+Exotic car rental Mascouche is simpler than most people think. Mascouche sits about 30 minutes northeast of downtown Montreal, close to Terrebonne and Saint-Lin-Laurentides, and our delivery service covers the entire area. Whether you live near Highway 25 or on the outskirts near the golf courses, the car arrives where you want it, when you want it.
+
+## How Does Exotic Car Rental Mascouche Delivery Work?
+
+We deliver the car directly to your address in Mascouche at no extra charge for standard bookings. A team member meets you, walks you through the car's controls, checks your license and deposit, and hands over the keys in about 15 minutes.
+
+The process:
+
+- Book by phone or WhatsApp and confirm your dates
+- We deliver the car washed, fueled, and inspected
+- You sign the rental agreement on the spot
+- At the end of the rental, we pick the car up wherever you are in Mascouche
+
+If you have questions about documents or insurance, our [FAQ](/faq) page covers the details, and [how it works](/how-it-works) explains the full booking flow.
+
+## How Much Does an Exotic Car Rental in Mascouche Cost Per Day?
+
+Daily rates for exotic car rental Mascouche range from $400/day to $2,399/day depending on the car. Here is what the fleet costs:
+
+- Audi RS5: $400/day, 450 hp, 0-100 km/h in 3.9 seconds
+- Toyota GR Supra: $400/day, 420 hp, 0-100 km/h in 3.9 seconds
+- BMW M4 Competition: $599/day, 503 hp, 0-100 km/h in 3.8 seconds
+- Porsche Panamera GTS: $699/day, 473 hp, 0-100 km/h in 3.2 seconds
+- Audi R8 V10: $899/day, 562 hp, 0-100 km/h in 3.2 seconds
+- Audi R8 Spyder: $1,299/day, 562 hp, 0-100 km/h in 3.5 seconds
+- Lamborghini Urus: $1,399/day, 641 hp, 0-100 km/h in 3.6 seconds
+- Lamborghini Huracán EVO Spyder: $1,499/day, 631 hp, 0-100 km/h in 3.1 seconds
+- Lamborghini Huracán Tecnica: $1,599/day, 631 hp, 0-100 km/h in 3.2 seconds
+- McLaren 600LT Spider: $1,999/day, 592 hp, 0-100 km/h in 2.8 seconds
+- Mercedes-Maybach S680 by Virgil Abloh: $2,399/day, 621 hp, 0-100 km/h in 4.4 seconds
+
+Browse the full [fleet](/fleet) to see every car, rate, and spec sheet before you commit.
+
+## Which Cars Are Best for Driving Around Mascouche and the North Shore?
+
+For the country roads around Mascouche, Chemin Sainte-Marie, and the ride toward Saint-Calixte, a convertible or a sharp handling coupe makes the most sense. The [Lamborghini Huracán EVO Spyder](/fleet/lamborghini-huracan-evo-spyder) at $1,499/day with 631 hp is the classic North Shore weekend pick: drop the roof on Highway 25 and listen to that V10.
+
+If you want raw lap times, the [McLaren 600LT](/cars/mclaren-600lt) at $1,199/day hits 100 km/h in 2.9 seconds with 592 hp. Prefer something you can daily drive and still turn heads? The [Porsche Panamera GTS](/fleet/porsche-panamera-gts) at $699/day blends 473 hp with real trunk space for a run to Terrebonne or a weekend in the Laurentians.
+
+For group events, weddings at the Mascouche golf clubs, or client pickups, the [Cadillac Escalade](/fleet/cadillac-escalade) at $599/day and the [Lamborghini Urus](/fleet/lamborghini-urus) at $1,399/day with 641 hp are the two SUVs people book most.
+
+## What Are the Requirements to Rent an Exotic Car in Mascouche?
+
+You need to be at least 25 years old for most supercars, hold a valid driver's license, and provide a security deposit that varies by car, typically a few thousand dollars held on a credit card. Some cars in the fleet are available to drivers 21 and up, so ask us directly and we will confirm per model.
+
+You also need full insurance coverage. If you have your own policy that covers rental vehicles, great. If not, we can walk you through coverage options when you book. International visitors can rent with a valid license from their home country plus a passport.
+
+Full requirement details are on our [FAQ](/faq) page, and you can message us any time through [contact](/contact).
+
+## Can I Get a Supercar Delivered the Same Day in Mascouche?
+
+Yes, same-day delivery to Mascouche is often possible when the car is available. We keep delivery windows flexible, including evenings and weekends, because most people book these cars for events that happen outside business hours.
+
+That said, the most requested cars, the Huracán EVO Spyder, the Urus, and the McLaren 600LT Spider, get booked weeks ahead in summer. If you have a wedding, a photo shoot, or a birthday locked in, reserve early. Weekday bookings are easier to score last minute and cost the same daily rate.
+
+We also deliver across the North Shore, including [Terrebonne](/locations/terrebonne), [Saint-Jérôme](/locations/saint-jerome), and [Repentigny](/locations/repentigny), so exotic car rental Mascouche works the same way as everywhere else in the region.
+
+## Is Renting an Exotic Car in Mascouche Worth It Compared to Montreal Pickup?
+
+Yes, and honestly it is the better option for North Shore residents. Driving to a downtown rental office means fighting traffic on Highway 25 or the 40, parking, paperwork, then driving back out. With delivery, the car shows up at your door and you start your rental clock behind the wheel.
+
+The rates are identical whether you pick up in Montreal or take delivery in Mascouche. You pay the daily rate, the deposit, and nothing else for standard delivery. That means a [BMW M5 Competition](/cars/bmw-m5-competition) at $599/day with 617 hp and a 0-100 time of 3.4 seconds costs the same delivered to Mascouche as it does picked up downtown.
+
+Check [reviews](/reviews) to see what past renters say about the delivery experience, and see our full [luxury car rental Montreal](/luxury-car-rental-montreal) service area.
+
+## FAQ
+
+### How much does it cost to rent a Lamborghini in Mascouche?
+
+Renting a Lamborghini in Mascouche costs between $1,399/day for the Urus and $1,599/day for the Huracán Tecnica. The Huracán EVO and EVO Spyder both sit at $1,499/day. All prices include delivery to Mascouche.
+
+### Do you deliver exotic cars to Mascouche for free?
+
+Yes, standard delivery to Mascouche and the surrounding North Shore is included at no extra charge. The car arrives fueled, detailed, and ready to drive, and we pick it up at the end of your rental.
+
+### How old do I have to be to rent an exotic car in Mascouche?
+
+Most supercars require drivers to be 25 or older with a valid license and a credit card for the deposit. Select vehicles are available to drivers 21 and up, so confirm your age eligibility with us before booking.
+
+### What is the fastest car available for delivery in Mascouche?
+
+The McLaren 600LT Spider is the quickest, hitting 100 km/h in 2.8 seconds with 592 hp, at $1,999/day. The McLaren 600LT coupe is close behind at 2.9 seconds for $1,199/day.
+
+### Can I rent an exotic car in Mascouche for just one day?
+
+Yes, the minimum rental is 24 hours, so a single-day rental works fine. Many customers book one day for a wedding, photo shoot, or weekend drive and return the car the next day.
+
+Book your exotic car rental Mascouche today by calling [438-809-4417](tel:438-809-4417) or messaging us on [WhatsApp](https://wa.me/14388094417).`,
+  },
+  {
     slug: 'exotic-car-rental-beloeil-south-shore-supercar-delivery',
     title: 'Exotic Car Rental Beloeil: South Shore Supercar Delivery',
     date: '2026-12-10',
