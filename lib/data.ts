@@ -37,6 +37,47 @@ export function turoLink(v: { turoUrl?: string }): string | null {
   return safeHttpsUrl(v.turoUrl);
 }
 
+/**
+ * Partner car (owned by another Turo host): only when the box is checked in
+ * the admin AND a valid Turo link is set. Partner cars always send clients to
+ * Turo, through the date popup that logs the click for tracking.
+ */
+export function isPartnerCar(v: { turoUrl?: string; partnerCar?: boolean }): boolean {
+  return !!v.partnerCar && !!turoLink(v);
+}
+
+/** Turo's numeric vehicle id (last number in the listing path), or null. */
+export function turoVehicleId(url?: string | null): string | null {
+  const safe = safeHttpsUrl(url ?? undefined);
+  if (!safe) return null;
+  const u = new URL(safe);
+  if (!/(^|\.)turo\.com$/i.test(u.hostname)) return null;
+  const m = u.pathname.match(/\/(\d{4,})\/?$/);
+  return m ? m[1] : null;
+}
+
+/** "2026-12-20" -> "12/20/2026" (the format Turo uses in its links). */
+export function turoDate(iso: string): string {
+  const [y, m, d] = iso.split("-");
+  return `${m}/${d}/${y}`;
+}
+
+/** Turo listing link with the client's dates and times already filled in. */
+export function turoLinkWithDates(
+  url: string,
+  start: string,
+  end: string,
+  startTime = "10:00",
+  endTime = "10:00",
+): string {
+  const u = new URL(url);
+  u.searchParams.set("startDate", turoDate(start));
+  u.searchParams.set("startTime", startTime);
+  u.searchParams.set("endDate", turoDate(end));
+  u.searchParams.set("endTime", endTime);
+  return u.toString();
+}
+
 /** true when the car must be booked on Turo only. */
 export function isTuroOnly(v: { turoUrl?: string; turoOnly?: boolean }): boolean {
   return !!v.turoOnly && !!turoLink(v);
@@ -90,6 +131,10 @@ export interface Vehicle {
   turoOnly?: boolean;
   /** iCal (.ics) link of the Turo calendar, shown as an availability calendar on the car page. */
   turoCalendarUrl?: string;
+  /** Car of another Turo host: BOOK goes to Turo through the tracked date popup. Needs turoUrl. */
+  partnerCar?: boolean;
+  /** Name of the partner (owner) of the car, for the tracking report. */
+  partnerName?: string;
   featured: boolean;
   premierVerified: boolean;
   instantConfirm: boolean;

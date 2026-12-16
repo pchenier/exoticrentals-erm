@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import BookingModal from "./BookingModal";
+import TuroBookButton from "./TuroBookButton";
 import { isBookable, vehicleStatus, STATUS_LABEL, type VehicleStatus } from "@/lib/data";
 
 export default function BookButton({
@@ -10,6 +11,7 @@ export default function BookButton({
   status,
   turoUrl,
   turoOnly,
+  partnerCar,
 }: {
   vehicleName: string;
   vehicleId?: string;
@@ -18,6 +20,8 @@ export default function BookButton({
   turoUrl?: string | null;
   /** Send people to Turo instead of opening our booking form. */
   turoOnly?: boolean;
+  /** Partner car: Turo through the tracked date popup. */
+  partnerCar?: boolean;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -46,6 +50,17 @@ export default function BookButton({
       >
         {STATUS_LABEL[vehicleStatus({ status })].toUpperCase()}
       </button>
+    );
+  }
+
+  if (partnerCar && turoUrl && vehicleId) {
+    return (
+      <TuroBookButton
+        vehicleId={vehicleId}
+        vehicleName={vehicleName}
+        turoUrl={turoUrl}
+        className="btn-gold-3d flex-1 py-4 text-center font-display tracking-[0.15em]"
+      />
     );
   }
 

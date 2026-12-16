@@ -217,6 +217,11 @@ function VehicleCard({
                 TURO{v.turoOnly ? " ONLY" : ""}
               </span>
             )}
+            {v.partnerCar && v.turoUrl?.trim() && (
+              <span className="text-[9px] text-white bg-[#593cfb] px-1 tracking-wider font-bold">
+                PARTENAIRE{v.partnerName?.trim() ? ` · ${v.partnerName.trim()}` : ""}
+              </span>
+            )}
           </div>
         </div>
 
@@ -293,6 +298,39 @@ function VehicleCard({
                 Réserver seulement sur Turo (les boutons BOOK envoient direct sur Turo)
               </span>
             </label>
+            <div className={`border p-3 flex flex-col gap-2 ${v.partnerCar && v.turoUrl?.trim() ? "border-[#593cfb]/60 bg-[#593cfb]/10" : "border-white/10"}`}>
+              <label className="flex items-center gap-2 cursor-pointer">
+                <input
+                  type="checkbox"
+                  checked={!!v.partnerCar && !!v.turoUrl?.trim()}
+                  disabled={!v.turoUrl?.trim()}
+                  onChange={(e) => update("partnerCar", e.target.checked)}
+                  className="accent-[#c9a96e]"
+                />
+                <span className="text-[10px] tracking-widest uppercase text-white">
+                  Auto partenaire (suivi Turo au max)
+                </span>
+              </label>
+              {!v.turoUrl?.trim() && (
+                <span className="text-[10px] text-red-300/80">Mets le lien Turo de l&apos;auto pour activer l&apos;auto partenaire.</span>
+              )}
+              {v.partnerCar && v.turoUrl?.trim() && (
+                <>
+                  <Field label="Nom du partenaire (propriétaire)">
+                    <input
+                      className={inputClass}
+                      placeholder="ex. Marc"
+                      value={v.partnerName ?? ""}
+                      onChange={(e) => update("partnerName", e.target.value)}
+                    />
+                  </Field>
+                  <p className="text-[10px] text-white/40 leading-relaxed">
+                    BOOK ouvre une fenêtre qui demande les dates au client, enregistre le clic, puis ouvre Turo avec ses dates déjà remplies.
+                    Chaque jour, le site regarde si ces dates sont devenues bloquées sur Turo. Résultats dans l&apos;onglet « Suivi Turo ».
+                  </p>
+                </>
+              )}
+            </div>
             <Field label="Calendrier Turo (lien iCal .ics) — optionnel">
               <input
                 className={inputClass}
@@ -624,6 +662,161 @@ function BookingsTab() {
   );
 }
 
+// ── Suivi Turo Tab (partner cars) ─────────────────────────────────────
+
+type TuroClickRow = {
+  id: number;
+  vehicle_name: string;
+  partner_name: string | null;
+  turo_vehicle_id: string | null;
+  start_date: string;
+  end_date: string;
+  start_time: string;
+  end_time: string;
+  before_state: string;
+  after_state: string | null;
+  verdict: string;
+  checked_at: string | null;
+  detected_at: string | null;
+  created_at: string;
+};
+
+const VERDICT: Record<string, { label: string; cls: string }> = {
+  booked_likely: { label: "Réservé via le site", cls: "text-green-300 border-green-400/40 bg-green-500/10" },
+  blocked_unsure: { label: "Bloqué sur Turo (à confirmer)", cls: "text-amber-300 border-amber-400/40 bg-amber-500/10" },
+  not_booked: { label: "Pas réservé (encore libre)", cls: "text-white/50 border-white/15" },
+  already_taken: { label: "Déjà pris au moment du clic", cls: "text-white/40 border-white/10" },
+  pending: { label: "En attente de vérif", cls: "text-white/40 border-white/10" },
+};
+
+const STATE_FR: Record<string, string> = { free: "libre", blocked: "bloqué", partial: "en partie bloqué", unknown: "inconnu" };
+
+function TuroTrackingTab() {
+  const [rows, setRows] = useState<TuroClickRow[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [checking, setChecking] = useState(false);
+  const [msg, setMsg] = useState("");
+
+  const load = () => {
+    setLoading(true);
+    fetch("/api/turo-clicks")
+      .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
+      .then((d) => { if (Array.isArray(d)) setRows(d); })
+      .catch((e) => setMsg(e.message))
+      .finally(() => setLoading(false));
+  };
+  useEffect(() => { load(); }, []);
+
+  const recheck = async () => {
+    setChecking(true);
+    setMsg("");
+    try {
+      const r = await fetch("/api/turo-clicks", { method: "POST" });
+      const d = await r.json();
+      setMsg(`${d.checked ?? 0} clic(s) vérifié(s) sur Turo · ${d.found ?? 0} nouvelle(s) réservation(s) détectée(s)`);
+      load();
+    } catch {
+      setMsg("La vérification a échoué");
+    } finally {
+      setChecking(false);
+    }
+  };
+
+  const del = async (id: number) => {
+    if (!confirm("Supprimer ce clic ?")) return;
+    await fetch(`/api/turo-clicks?id=${id}`, { method: "DELETE" });
+    load();
+  };
+
+  const nights = (a: string, b: string) => Math.max(1, Math.round((Date.parse(b) - Date.parse(a)) / 864e5));
+
+  // Totals per partner.
+  const byPartner = new Map<string, { clicks: number; booked: number; unsure: number; days: number }>();
+  for (const r of rows) {
+    const k = r.partner_name?.trim() || "Sans nom";
+    const t = byPartner.get(k) ?? { clicks: 0, booked: 0, unsure: 0, days: 0 };
+    t.clicks++;
+    if (r.verdict === "booked_likely") { t.booked++; t.days += nights(r.start_date, r.end_date); }
+    if (r.verdict === "blocked_unsure") t.unsure++;
+    byPartner.set(k, t);
+  }
+  const unknownCount = rows.filter((r) => r.before_state === "unknown" && (r.after_state ?? "unknown") === "unknown").length;
+
+  if (loading) return <div className="max-w-5xl mx-auto p-4 text-white/40 text-xs">Chargement…</div>;
+
+  return (
+    <div className="max-w-5xl mx-auto p-4 flex flex-col gap-3">
+      <div className="flex items-center justify-between gap-3">
+        <span className="text-[10px] text-white/30 tracking-widest uppercase">
+          {rows.length} clic{rows.length > 1 ? "s" : ""} vers Turo (autos partenaires)
+        </span>
+        <div className="flex gap-2">
+          <button onClick={recheck} disabled={checking} className="text-[10px] tracking-widest uppercase border border-[#593cfb]/60 text-white bg-[#593cfb]/20 hover:bg-[#593cfb]/40 px-3 py-1.5 transition-colors disabled:opacity-40">
+            {checking ? "Vérification…" : "Vérifier Turo maintenant"}
+          </button>
+          <button onClick={load} className="text-[10px] tracking-widest uppercase border border-white/10 hover:border-[#c9a96e]/40 text-white/60 hover:text-[#c9a96e] px-3 py-1.5 transition-colors">
+            Rafraîchir
+          </button>
+        </div>
+      </div>
+      {msg && <div className="text-[11px] text-[#c9a96e] border border-[#c9a96e]/20 px-3 py-2">{msg}</div>}
+
+      {byPartner.size > 0 && (
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2">
+          {[...byPartner.entries()].map(([name, t]) => (
+            <div key={name} className="border border-white/10 bg-[#0d0d0d] p-3">
+              <div className="text-sm text-white">{name}</div>
+              <div className="text-[11px] text-white/60 mt-1">
+                {t.clicks} clic{t.clicks > 1 ? "s" : ""} · <span className="text-green-300">{t.booked} réservé{t.booked > 1 ? "s" : ""} ({t.days} jour{t.days > 1 ? "s" : ""})</span>
+                {t.unsure > 0 && <span className="text-amber-300"> · {t.unsure} à confirmer</span>}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {rows.length > 0 && unknownCount === rows.length && (
+        <div className="text-[11px] text-amber-300/80 border border-amber-400/20 px-3 py-2">
+          Turo ne répond pas à la lecture des disponibilités pour l&apos;instant : les clics sont bien enregistrés, mais la détection automatique reste « inconnu ».
+        </div>
+      )}
+
+      {rows.length === 0 && (
+        <div className="text-white/40 text-xs border border-white/10 px-4 py-8 text-center">
+          Aucun clic pour le moment. Coche « Auto partenaire » (avec le lien Turo) sur une auto dans Fleet pour commencer le suivi.
+        </div>
+      )}
+
+      {rows.map((r) => {
+        const v = VERDICT[r.verdict] ?? VERDICT.pending;
+        return (
+          <div key={r.id} className="border border-white/10 bg-[#0d0d0d] p-3 flex flex-col gap-1.5">
+            <div className="flex items-start justify-between gap-3">
+              <div>
+                <span className="text-sm text-white">{r.vehicle_name}</span>
+                {r.partner_name && <span className="text-[11px] text-white/40"> · {r.partner_name}</span>}
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <span className={`text-[9px] tracking-widest uppercase border px-2 py-1 ${v.cls}`}>{v.label}</span>
+                <button onClick={() => del(r.id)} className="text-[9px] tracking-widest uppercase text-white/30 hover:text-red-400">Supprimer</button>
+              </div>
+            </div>
+            <div className="flex flex-wrap gap-x-5 gap-y-1 text-[11px] text-white/60">
+              <span><span className="text-white/30 uppercase text-[9px] tracking-wider">Dates </span>{r.start_date} {r.start_time} → {r.end_date} {r.end_time} ({nights(r.start_date, r.end_date)} j)</span>
+              <span><span className="text-white/30 uppercase text-[9px] tracking-wider">Turo au clic </span>{STATE_FR[r.before_state] ?? r.before_state}</span>
+              <span><span className="text-white/30 uppercase text-[9px] tracking-wider">Turo maintenant </span>{r.after_state ? STATE_FR[r.after_state] ?? r.after_state : "pas encore vérifié"}</span>
+            </div>
+            <div className="text-[9px] text-white/25">
+              Clic le {new Date(r.created_at).toLocaleString("fr-CA")}
+              {r.detected_at && ` · bloqué sur Turo détecté le ${new Date(r.detected_at).toLocaleString("fr-CA")}`}
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 // ── Rental status buttons (shown on each vehicle row) ────────────────
 const STATUS_OPTIONS: { value: VehicleStatus; label: string; active: string }[] = [
   { value: "available", label: "Disponible", active: "bg-green-500/20 text-green-300 border-green-500/40" },
@@ -662,7 +855,7 @@ export default function AdminPage() {
   const [saving, setSaving] = useState(false);
   const [saveMsg, setSaveMsg] = useState<string | null>(null);
   const [search, setSearch] = useState("");
-  const [tab, setTab] = useState<"fleet" | "bookings">("fleet");
+  const [tab, setTab] = useState<"fleet" | "bookings" | "turo">("fleet");
 
   // Load vehicles from live API on auth
   useEffect(() => {
@@ -849,6 +1042,12 @@ export default function AdminPage() {
             >
               Bookings
             </button>
+            <button
+              onClick={() => setTab("turo")}
+              className={`text-[10px] tracking-widest uppercase px-3 py-1.5 transition-colors ${tab === "turo" ? "bg-[#c9a96e] text-black font-medium" : "text-white/50 hover:text-[#c9a96e]"}`}
+            >
+              Suivi Turo
+            </button>
           </div>
           <button
             onClick={handleLogout}
@@ -892,6 +1091,8 @@ export default function AdminPage() {
       {/* Bookings tab */}
       {tab === "bookings" ? (
         <BookingsTab />
+      ) : tab === "turo" ? (
+        <TuroTrackingTab />
       ) : (
         <div className="max-w-5xl mx-auto p-4 flex flex-col gap-2">
           {filtered.map((v) => {

@@ -1,7 +1,7 @@
 // @ts-nocheck
 import fs from "fs";
 import * as pathModule from "path";
-import { reviews, vehicleStatus, isBookable, isTuroOnly, turoLink } from "@/lib/data";
+import { reviews, vehicleStatus, isBookable, isPartnerCar, isTuroOnly, turoLink } from "@/lib/data";
 import { getTuroBusyDays } from "@/lib/turo-calendar";
 import TuroAvailability from "@/components/TuroAvailability";
 import { getVehicleBySlug, getAllVehicles } from "@/lib/queries";
@@ -53,7 +53,8 @@ export default async function VehicleDetailPage({ params }: Props) {
   const allVehicles = await getAllVehicles();
   const similar = allVehicles.filter(v => v.category === vehicle.category && v.id !== vehicle.id && v.available).slice(0, 3);
   const turoUrl = turoLink(vehicle);
-  const turoOnly = isTuroOnly(vehicle);
+  const partnerCar = isPartnerCar(vehicle);
+  const turoOnly = isTuroOnly(vehicle) || partnerCar;
   const busyDays = vehicle.turoCalendarUrl ? await getTuroBusyDays(vehicle.turoCalendarUrl) : null;
   const vehicleReviews = reviews.filter(r => r.vehicle === `${vehicle.make} ${vehicle.model}`);
 
@@ -139,7 +140,7 @@ export default async function VehicleDetailPage({ params }: Props) {
 
               {/* CTA */}
               <div className="flex flex-col sm:flex-row gap-4">
-                <BookButton vehicleName={`${vehicle.make} ${vehicle.model}`} vehicleId={vehicle.id} status={vehicle.status} turoUrl={turoUrl} turoOnly={turoOnly} />
+                <BookButton vehicleName={`${vehicle.make} ${vehicle.model}`} vehicleId={vehicle.id} status={vehicle.status} turoUrl={turoUrl} turoOnly={turoOnly} partnerCar={partnerCar} />
                 {turoUrl && !turoOnly && isBookable(vehicle) && (
                   <a href={turoUrl} target="_blank" rel="noopener noreferrer" className="flex-1 py-4 border border-silver text-silver text-center font-display tracking-[0.15em] hover:border-champagne hover:text-champagne transition-colors">
                     BOOK ON TURO
