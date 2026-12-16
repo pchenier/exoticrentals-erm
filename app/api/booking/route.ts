@@ -11,23 +11,18 @@ const ERM_NUMBER_ID = process.env.OPENPHONE_NUMBER_ID || 'PND9VDWaez';
 function clientConfirmationText(firstName: string) {
   const hi = firstName ? `Bonjour ${firstName}, ` : 'Bonjour, ';
   return [
-    `Exotic Rentals Montréal: ${hi}notre équipe a bien reçu votre demande. Pourriez-vous s'il vous plaît nous envoyer une photo de votre permis de conduire?`,
+    `Exotic Rentals Montréal: ${hi}notre équipe a bien reçu votre demande. Pourriez-vous nous envoyer une photo de votre permis de conduire?`,
     '',
-    `Hi${firstName ? ` ${firstName}` : ''}, our team has received your request. Could you please send us a photo of your driver's licence?`,
+    `Hi${firstName ? ` ${firstName}` : ''}, we received your request. Could you please send us a photo of your driver's licence?`,
   ].join('\n');
 }
 
 // Second auto-text: rental rules (wording from pan, 2026-12-16).
 function clientRulesText() {
   return [
-    'Pour ce qui est des règles :',
-    '• 18 ans minimum, permis de conduire complet et valide obligatoire',
-    '• Normalement 200 km autorisés par jour',
-    '• Location et dépôt payables en argent comptant, carte de crédit/débit ou crypto',
-    '• Interdit de fumer ou vapoter dans la voiture',
-    '• Pas de piste, pas de vitesse excessive, pas de course',
+    'Règles : 18 ans min. et permis complet valide. 200 km/jour inclus. Paiement et dépôt : comptant, carte ou crypto. Interdit de fumer/vapoter. Pas de piste, course ni vitesse excessive.',
     '',
-    'Rules: 18+ with a valid full driver\'s licence. Normally 200 km/day included. Rental and deposit can be paid by cash, credit/debit card or crypto. No smoking or vaping in the car. No track, excessive speeding or racing.',
+    'Rules: 18+ with a valid full licence. 200 km/day included. Payment & deposit: cash, card or crypto. No smoking/vaping. No track, racing or excessive speeding.',
   ].join('\n');
 }
 
