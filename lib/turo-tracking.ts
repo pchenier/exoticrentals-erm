@@ -188,3 +188,17 @@ export async function recheckClicks(limit = 60): Promise<{ checked: number; foun
   }
   return { checked: rows.length, found };
 }
+
+/**
+ * Runs the re-check if it hasn't run in the last 12 hours. Called on site
+ * activity (each partner click), so tracking keeps going even without the
+ * daily cron (which needs CRON_SECRET in Vercel).
+ */
+export async function recheckIfStale(): Promise<void> {
+  await ensureTable();
+  const { rows } = await sql`
+    SELECT 1 FROM turo_clicks WHERE checked_at > now() - interval '12 hours' LIMIT 1
+  `;
+  if (rows.length) return;
+  await recheckClicks(20);
+}

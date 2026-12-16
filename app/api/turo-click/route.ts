@@ -2,7 +2,7 @@ import { NextRequest, NextResponse, after } from "next/server";
 import { sql } from "@/lib/db";
 import { getAllVehiclesLive } from "@/lib/vehicle-store";
 import { isPartnerCar, turoLink, turoVehicleId } from "@/lib/data";
-import { ensureTable, readTuroAvailability } from "@/lib/turo-tracking";
+import { ensureTable, readTuroAvailability, recheckIfStale } from "@/lib/turo-tracking";
 
 export const dynamic = "force-dynamic";
 
@@ -78,6 +78,7 @@ export async function POST(req: NextRequest) {
             verdict = CASE WHEN ${before}::text = 'blocked' THEN 'already_taken' ELSE verdict END
         WHERE id = ${id}
       `;
+      await recheckIfStale().catch((e) => console.warn("turo recheck failed:", e));
     });
   } catch (e) {
     console.error("turo-click log failed:", e);
