@@ -17,6 +17,31 @@ export function isBookable(v: { status?: VehicleStatus }): boolean {
   return vehicleStatus(v) === "available";
 }
 
+/** Returns a safe https link (or null) for an admin-entered URL. */
+export function safeHttpsUrl(raw?: string): string | null {
+  if (!raw) return null;
+  let s = raw.trim();
+  if (!s) return null;
+  s = s.replace(/^webcals?:\/\//i, "https://");
+  if (!/^[a-z]+:\/\//i.test(s)) s = `https://${s}`;
+  try {
+    const u = new URL(s);
+    return u.protocol === "https:" ? u.toString() : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Turo listing link for a car, or null when none is set. */
+export function turoLink(v: { turoUrl?: string }): string | null {
+  return safeHttpsUrl(v.turoUrl);
+}
+
+/** true when the car must be booked on Turo only. */
+export function isTuroOnly(v: { turoUrl?: string; turoOnly?: boolean }): boolean {
+  return !!v.turoOnly && !!turoLink(v);
+}
+
 export const STATUS_LABEL: Record<VehicleStatus, string> = {
   available: "Available",
   unavailable: "Unavailable",
@@ -59,6 +84,12 @@ export interface Vehicle {
   available: boolean;
   /** Rental status set from the admin. Missing = "available". */
   status?: VehicleStatus;
+  /** Turo listing for this car (set in the admin). */
+  turoUrl?: string;
+  /** true = the BOOK buttons send people straight to Turo instead of our form. */
+  turoOnly?: boolean;
+  /** iCal (.ics) link of the Turo calendar, shown as an availability calendar on the car page. */
+  turoCalendarUrl?: string;
   featured: boolean;
   premierVerified: boolean;
   instantConfirm: boolean;

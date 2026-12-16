@@ -212,6 +212,11 @@ function VehicleCard({
               <span className="text-[9px] text-red-400 tracking-wider">HIDDEN</span>
             )}
             {v.featured && <span className="text-[9px] text-[#c9a96e] tracking-wider">FEATURED</span>}
+            {v.turoUrl?.trim() && (
+              <span className="text-[9px] text-[#593cfb] bg-white px-1 tracking-wider font-bold">
+                TURO{v.turoOnly ? " ONLY" : ""}
+              </span>
+            )}
           </div>
         </div>
 
@@ -263,6 +268,43 @@ function VehicleCard({
               <input type="checkbox" checked={v.convertible} onChange={(e) => update("convertible", e.target.checked)} className="accent-[#c9a96e]" />
               <span className="text-[10px] tracking-widest uppercase text-white/50">Convertible</span>
             </label>
+          </div>
+
+          {/* Turo */}
+          <div className="border border-white/10 p-3 flex flex-col gap-3">
+            <div className="text-[10px] tracking-widest uppercase text-[#c9a96e]">Turo</div>
+            <Field label="Lien Turo (page de l'auto sur Turo)">
+              <input
+                className={inputClass}
+                placeholder="https://turo.com/ca/fr/location-auto/..."
+                value={v.turoUrl ?? ""}
+                onChange={(e) => update("turoUrl", e.target.value)}
+              />
+            </Field>
+            <label className="flex items-center gap-2 cursor-pointer">
+              <input
+                type="checkbox"
+                checked={!!v.turoOnly}
+                disabled={!v.turoUrl?.trim()}
+                onChange={(e) => update("turoOnly", e.target.checked)}
+                className="accent-[#c9a96e]"
+              />
+              <span className="text-[10px] tracking-widest uppercase text-white/50">
+                Réserver seulement sur Turo (les boutons BOOK envoient direct sur Turo)
+              </span>
+            </label>
+            <Field label="Calendrier Turo (lien iCal .ics) — optionnel">
+              <input
+                className={inputClass}
+                placeholder="https://... .ics"
+                value={v.turoCalendarUrl ?? ""}
+                onChange={(e) => update("turoCalendarUrl", e.target.value)}
+              />
+            </Field>
+            <p className="text-[10px] text-white/30 leading-relaxed">
+              Sans « seulement Turo » : un 2e bouton « Book on Turo » apparaît sur la fiche de l&apos;auto, à côté de notre formulaire.
+              Avec le lien iCal : les dates déjà réservées sur Turo s&apos;affichent dans un calendrier sur la fiche (mis à jour aux 15 min).
+            </p>
           </div>
 
           {/* Basic info */}

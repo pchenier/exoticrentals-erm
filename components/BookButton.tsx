@@ -8,10 +8,16 @@ export default function BookButton({
   vehicleName,
   vehicleId,
   status,
+  turoUrl,
+  turoOnly,
 }: {
   vehicleName: string;
   vehicleId?: string;
   status?: VehicleStatus;
+  /** Safe Turo link (already checked). */
+  turoUrl?: string | null;
+  /** Send people to Turo instead of opening our booking form. */
+  turoOnly?: boolean;
 }) {
   const [open, setOpen] = useState(false);
 
@@ -40,6 +46,19 @@ export default function BookButton({
       >
         {STATUS_LABEL[vehicleStatus({ status })].toUpperCase()}
       </button>
+    );
+  }
+
+  if (turoOnly && turoUrl) {
+    return (
+      <a
+        href={turoUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="btn-gold-3d flex-1 py-4 text-center font-display tracking-[0.15em]"
+      >
+        BOOK ON TURO
+      </a>
     );
   }
 
