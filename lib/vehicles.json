@@ -992,7 +992,7 @@
       "convertible": false,
       "available": true,
       "featured": true,
-      "premierVerified": true,
+      "premierVerified": false,
       "instantConfirm": true,
       "displayOrder": 26,
       "images": [
@@ -1051,7 +1051,7 @@
       "convertible": false,
       "available": true,
       "featured": true,
-      "premierVerified": true,
+      "premierVerified": false,
       "instantConfirm": true,
       "displayOrder": 12,
       "images": [
