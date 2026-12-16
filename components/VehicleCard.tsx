@@ -3,8 +3,9 @@
 import { useState, useEffect } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import Link from "next/link";
-import { isBookable, isTuroOnly, turoLink, vehicleStatus, STATUS_LABEL, STATUS_SHORT, type Vehicle } from "@/lib/data";
+import { isBookable, isPartnerCar, isTuroOnly, turoLink, vehicleStatus, STATUS_LABEL, STATUS_SHORT, type Vehicle } from "@/lib/data";
 import BookingModal from "./BookingModal";
+import TuroBookButton from "./TuroBookButton";
 import UnavailableRibbon from "./UnavailableRibbon";
 
 export default function VehicleCard({ vehicle, index = 0 }: { vehicle: Vehicle; index?: number }) {
@@ -12,6 +13,7 @@ export default function VehicleCard({ vehicle, index = 0 }: { vehicle: Vehicle; 
   const prefersReducedMotion = useReducedMotion();
   const bookable = isBookable(vehicle);
   const turoOnly = isTuroOnly(vehicle);
+  const partner = isPartnerCar(vehicle);
   // Start with animations DISABLED so SSR renders fully visible cards.
   // After mount we check the device: desktop hover → enable scroll-reveal;
   // touch / reduced-motion → keep static (iOS freezes rAF during momentum
@@ -84,7 +86,14 @@ export default function VehicleCard({ vehicle, index = 0 }: { vehicle: Vehicle; 
           </div>
 
           <div className="flex gap-2">
-            {bookable && turoOnly ? (
+            {bookable && partner ? (
+              <TuroBookButton
+                vehicleId={vehicle.id}
+                vehicleName={`${vehicle.make} ${vehicle.model}`}
+                turoUrl={turoLink(vehicle)!}
+                className="btn-gold-3d flex-1 py-2 sm:py-2.5 text-center text-[10px] sm:text-xs font-body font-bold tracking-[0.08em] sm:tracking-[0.1em]"
+              />
+            ) : bookable && turoOnly ? (
               <a
                 href={turoLink(vehicle)!}
                 target="_blank"
