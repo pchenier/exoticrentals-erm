@@ -17,6 +17,38 @@ function clientConfirmationText(firstName: string) {
   ].join('\n');
 }
 
+// Second auto-text: rental rules (wording from pan, 2026-12-16).
+function clientRulesText() {
+  return [
+    'Pour ce qui est des règles :',
+    '• 18 ans minimum, permis de conduire complet et valide obligatoire',
+    '• Normalement 200 km autorisés par jour',
+    '• Location et dépôt payables en argent comptant, carte de crédit/débit ou crypto',
+    '• Interdit de fumer ou vapoter dans la voiture',
+    '• Pas de piste, pas de vitesse excessive, pas de course',
+    '',
+    'Rules: 18+ with a valid full driver\'s licence. Normally 200 km/day included. Rental and deposit can be paid by cash, credit/debit card or crypto. No smoking or vaping in the car. No track, excessive speeding or racing.',
+  ].join('\n');
+}
+
+async function sendSms(to: string, content: string): Promise<string> {
+  try {
+    const res = await fetch('https://api.openphone.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Authorization': OPENPHONE_API_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ phoneNumberId: ERM_NUMBER_ID, from: ERM_PHONE, to: [to], content }),
+    });
+    if (!res.ok) {
+      console.error('Client SMS failed:', res.status, await res.text());
+      return `failed: HTTP ${res.status}`;
+    }
+    return 'sent';
+  } catch (err: unknown) {
+    console.error('Client SMS error:', err instanceof Error ? err.message : String(err));
+    return 'failed: network';
+  }
+}
+
 // Normalize a phone typed in the form to E.164 (+1XXXXXXXXXX for North America).
 function toE164(raw: string): string | null {
   const trimmed = raw.trim();
@@ -31,26 +63,10 @@ async function sendClientConfirmation(name: string, phone: string): Promise<stri
   const to = toE164(phone);
   if (!to || to === ERM_PHONE) return 'skipped: bad phone';
   const firstName = name.trim().split(/\s+/)[0] || '';
-  try {
-    const res = await fetch('https://api.openphone.com/v1/messages', {
-      method: 'POST',
-      headers: { 'Authorization': OPENPHONE_API_KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        phoneNumberId: ERM_NUMBER_ID,
-        from: ERM_PHONE,
-        to: [to],
-        content: clientConfirmationText(firstName),
-      }),
-    });
-    if (!res.ok) {
-      console.error('Client confirmation SMS failed:', res.status, await res.text());
-      return `failed: HTTP ${res.status}`;
-    }
-    return 'sent';
-  } catch (err: unknown) {
-    console.error('Client confirmation SMS error:', err instanceof Error ? err.message : String(err));
-    return 'failed: network';
-  }
+  const first = await sendSms(to, clientConfirmationText(firstName));
+  if (first !== 'sent') return first;
+  const second = await sendSms(to, clientRulesText());
+  return second === 'sent' ? 'sent' : `rules ${second}`;
 }
 
 export async function POST(req: NextRequest) {
