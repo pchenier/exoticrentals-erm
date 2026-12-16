@@ -1,7 +1,9 @@
 // @ts-nocheck
 import fs from "fs";
 import * as pathModule from "path";
-import { reviews, vehicleStatus } from "@/lib/data";
+import { reviews, vehicleStatus, isBookable, isTuroOnly, turoLink } from "@/lib/data";
+import { getTuroBusyDays } from "@/lib/turo-calendar";
+import TuroAvailability from "@/components/TuroAvailability";
 import { getVehicleBySlug, getAllVehicles } from "@/lib/queries";
 import { notFound } from "next/navigation";
 import Navigation from "@/components/Navigation";
@@ -50,6 +52,9 @@ export default async function VehicleDetailPage({ params }: Props) {
 
   const allVehicles = await getAllVehicles();
   const similar = allVehicles.filter(v => v.category === vehicle.category && v.id !== vehicle.id && v.available).slice(0, 3);
+  const turoUrl = turoLink(vehicle);
+  const turoOnly = isTuroOnly(vehicle);
+  const busyDays = vehicle.turoCalendarUrl ? await getTuroBusyDays(vehicle.turoCalendarUrl) : null;
   const vehicleReviews = reviews.filter(r => r.vehicle === `${vehicle.make} ${vehicle.model}`);
 
   return (
@@ -129,9 +134,17 @@ export default async function VehicleDetailPage({ params }: Props) {
                 </div>
               </div>
 
+              {/* Turo availability calendar (from the car's Turo iCal link) */}
+              {busyDays && isBookable(vehicle) && <TuroAvailability busyDays={busyDays} turoUrl={turoUrl} />}
+
               {/* CTA */}
               <div className="flex flex-col sm:flex-row gap-4">
-                <BookButton vehicleName={`${vehicle.make} ${vehicle.model}`} vehicleId={vehicle.id} status={vehicle.status} />
+                <BookButton vehicleName={`${vehicle.make} ${vehicle.model}`} vehicleId={vehicle.id} status={vehicle.status} turoUrl={turoUrl} turoOnly={turoOnly} />
+                {turoUrl && !turoOnly && isBookable(vehicle) && (
+                  <a href={turoUrl} target="_blank" rel="noopener noreferrer" className="flex-1 py-4 border border-silver text-silver text-center font-display tracking-[0.15em] hover:border-champagne hover:text-champagne transition-colors">
+                    BOOK ON TURO
+                  </a>
+                )}
                 <a href={"https://wa.me/14388094417?text=" + encodeURIComponent("Hi, I'm interested in the " + vehicle.make + " " + vehicle.model)} target="_blank" rel="noopener noreferrer" className="flex-1 py-4 border border-silver text-silver text-center font-display tracking-[0.15em] hover:border-champagne hover:text-champagne transition-colors">
                   WHATSAPP CONCIERGE
                 </a>
