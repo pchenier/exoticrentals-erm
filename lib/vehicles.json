@@ -694,7 +694,7 @@
       "convertible": false,
       "available": true,
       "featured": true,
-      "premierVerified": false,
+      "premierVerified": true,
       "instantConfirm": true,
       "displayOrder": 22,
       "images": [
@@ -728,7 +728,9 @@
           "label": "Verified",
           "icon": "shield-check"
         }
-      ]
+      ],
+      "turoUrl": "https://turo.com/ca/en/suv-rental/canada/blainville-qc/mercedes-benz/glc-class/4002018",
+      "turoOnly": true
     },
     {
       "id": "23",
